@@ -206,12 +206,6 @@ function checkResource(resource, seenIds, errors) {
   }
 
   if (resource.media?.type !== 'original-illustration') errors.push(`${at('media.type')} 必须是 original-illustration`);
-  if (!isNonEmptyString(resource.media?.emoji) || !isNonEmptyString(resource.media?.accent)) {
-    errors.push(`${at('media')} 需要 emoji 与 accent`);
-  }
-  if (!isNonEmptyString(resource.media?.theme) || !resource.media.theme.includes('linear-gradient')) {
-    errors.push(`${at('media.theme')} 需要 linear-gradient 主题`);
-  }
 
   if (!Array.isArray(resource.sourceEvidence) || resource.sourceEvidence.length === 0) {
     errors.push(`${at('sourceEvidence')} 至少一条来源`);

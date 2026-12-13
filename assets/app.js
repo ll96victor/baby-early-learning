@@ -23,24 +23,22 @@ const UI = {
   zh: {
     brand: '宝宝早教资源库',
     brandSub: '0～3岁 · 家长精选',
-    navResources: '资源库',
     navGuide: '收录说明',
     navAbout: '关于本站',
-    sideCategory: '资源分类',
-    sideFilter: '进一步筛选',
+    ageBadge: '0～3 岁家庭适用 · 家长陪同',
     platformLabel: '使用平台',
     languageLabel: '资源语言',
     verificationLabel: '验证状态',
-    ageNoteTitle: '👶 关于适用年龄',
-    ageNoteBody: '本资源库面向 0～3 岁家庭，不细分更小年龄段。资源是否适合当前孩子，请家长结合实际发展情况陪同选择。',
     statusHelp: '状态标签怎么看',
     headline: '为宝宝精选互动早教资源',
     introBody: '0～3 岁家庭的早教资源目录。Lucas 优先，中文资源靠前，并如实记录声音、加载与验证状态。',
-    resourceCount: '条资源 · 三个分层',
-    filterButton: '筛选',
+    resourceCount: '条真实入口 · 三个分层',
+    filterButton: '筛选与排序',
     reset: '清除筛选',
     resultTitle: '精选互动资源',
     sortLabel: '排序方式',
+    viewAlbum: '画册',
+    viewList: '列表',
     loading: '正在读取资源数据…',
     loadErrorTitle: '暂时无法读取资源数据',
     loadErrorBody: '请确认你是通过本地服务器或线上网址打开本站，而不是直接双击 HTML 文件。',
@@ -65,6 +63,8 @@ const UI = {
     checkedFact: '核查日期',
     issuesTitle: '已记录的边界或异常',
     noIssues: '暂无独立异常记录，仍需以验证说明为准。',
+    boundaryPrefix: '家长留意：',
+    moreIssues: '（另有 {n} 条边界见详情）',
     allPlatforms: '所有平台',
     allLanguages: '所有语言',
     allVerifications: '所有验证状态',
@@ -73,7 +73,7 @@ const UI = {
     sortName: '名称排序',
     matches: '共 {n} 条',
     footerPrefix: '资源核查日期',
-    footerIllustration: '插画为原创占位图',
+    footerIllustration: '插画为原创几何绘本示意图',
     footerHosting: '本站不托管第三方游戏',
     repoLink: 'GitHub 仓库与收录标准',
     curationTitle: '收录说明',
@@ -86,8 +86,8 @@ const UI = {
     aboutTitle: '关于本站',
     aboutIntro: '这是一个面向 0～3 岁家庭的静态资源导航站：没有账号、数据库、后台、评论或跟踪脚本。',
     aboutPoints: [
-      '桌面端保留 B 型布局：左侧分类与筛选，右侧横向资源列表。',
-      '手机端把分类放到顶部，并提供筛选抽屉。',
+      '采用精装绘本触感卡片排版：顶部书签式分类条，精选条目以主故事大卡呈现，其余条目双列画册或紧凑列表切换。',
+      '手机端支持横向分类书签与折叠筛选面板，保持零横向溢出。',
       '网站与 GitHub README 的 14 条资源清单来自同一份 data/resources.json。',
       '外部链接在新标签页打开，本站不托管、不嵌入第三方游戏。'
     ],
@@ -95,30 +95,27 @@ const UI = {
     techTitle: '技术说明',
     techBody: '纯静态 HTML/CSS/JavaScript，可直接部署到 GitHub Pages；资源数据由 data/resources.json 驱动，数据校验与 README 同步由 Node 脚本完成。',
     linkNote: '此链接会在新标签页打开第三方官方网站。本站不托管游戏、不自动播放声音，也不收集儿童语音或个人信息。',
-    home: '资源库',
-    closeDrawer: '关闭筛选'
+    navResources: '站点特点'
   },
   en: {
     brand: 'Baby Early Learning Library',
     brandSub: 'Ages 0–3 · Parent curated',
-    navResources: 'Explore',
     navGuide: 'Curation policy',
     navAbout: 'About this site',
-    sideCategory: 'Browse topics',
-    sideFilter: 'Refine results',
+    ageBadge: 'Ages 0–3 · Parent-guided play',
     platformLabel: 'Platform',
     languageLabel: 'Content language',
     verificationLabel: 'Verification',
-    ageNoteTitle: '👶 About age suitability',
-    ageNoteBody: 'This library is for families with children aged 0–3 and does not use narrower age brackets. Parents should decide what suits each child and supervise play.',
     statusHelp: 'How to read the labels',
     headline: 'Gentle discoveries for little learners',
     introBody: 'A resource directory for families with children aged 0–3. Lucas comes first, Mandarin resources follow, and audio, loading and verification notes stay honest.',
-    resourceCount: 'resources · three tiers',
-    filterButton: 'Filters',
+    resourceCount: 'real entries · three tiers',
+    filterButton: 'Filters & sort',
     reset: 'Clear filters',
     resultTitle: 'Curated interactive activities',
     sortLabel: 'Sort by',
+    viewAlbum: 'Album',
+    viewList: 'List',
     loading: 'Loading resource data…',
     loadErrorTitle: 'Resource data could not be loaded',
     loadErrorBody: 'Open the site through a local server or the live URL rather than double-clicking the HTML file.',
@@ -143,6 +140,8 @@ const UI = {
     checkedFact: 'Checked on',
     issuesTitle: 'Recorded limits or issues',
     noIssues: 'No separate issue is recorded; the verification note still applies.',
+    boundaryPrefix: 'Parent note: ',
+    moreIssues: ' (+{n} more in details)',
     allPlatforms: 'Any platform',
     allLanguages: 'Any language',
     allVerifications: 'Any verification state',
@@ -151,7 +150,7 @@ const UI = {
     sortName: 'Name A–Z',
     matches: '{n} entries',
     footerPrefix: 'Resources checked on',
-    footerIllustration: 'Original placeholder illustrations',
+    footerIllustration: 'Original geometric picture-book illustrations',
     footerHosting: 'This site does not host third-party games',
     repoLink: 'GitHub repository and curation policy',
     curationTitle: 'Curation policy',
@@ -164,8 +163,8 @@ const UI = {
     aboutTitle: 'About this site',
     aboutIntro: 'A static resource directory for families with children aged 0–3: no accounts, database, backend, comments or tracking scripts.',
     aboutPoints: [
-      'Desktop keeps layout B: topics and filters on the left, horizontal resource rows on the right.',
-      'On mobile, topics move to the top with a filter drawer.',
+      'Uses a picture-book tactile card layout: top bookmark category bar, a hero story card for featured picks, and 2-column album or compact list view.',
+      'On mobile, filters collapse cleanly with zero horizontal overflow.',
       'The website and GitHub README use the same 14-entry data/resources.json.',
       'External links open in a new tab; this site does not host or embed third-party games.'
     ],
@@ -173,26 +172,176 @@ const UI = {
     techTitle: 'Technical note',
     techBody: 'Plain static HTML/CSS/JavaScript, deployable to GitHub Pages. Resource data is driven by data/resources.json; validation and README syncing run through Node scripts.',
     linkNote: 'This opens the third-party official website in a new tab. This site does not host games, auto-play audio or collect children’s voices or personal information.',
-    home: 'Resources',
-    closeDrawer: 'Close filters'
+    navResources: 'Highlights'
   }
 };
 
 const ICONS = {
-  grid: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>',
-  heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20s-7-4.2-7-9.2A4 4 0 0 1 12 7a4 4 0 0 1 7 3.8C19 15.8 12 20 12 20Z"/></svg>',
-  speech: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8M8 12h5"/></svg>',
-  letters: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19 10 5h4l5 14M7.5 14h9"/></svg>',
-  music: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 18V6l10-2v11"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="15" r="2.5"/></svg>',
-  keyboard: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M6 10h.01M9 10h.01M12 10h.01M15 10h.01M18 10h.01M7 14h10"/></svg>',
-  paw: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="7" cy="9" r="2"/><circle cx="12" cy="7" r="2"/><circle cx="17" cy="9" r="2"/><path d="M7.5 17c0-2.5 2-4.5 4.5-4.5s4.5 2 4.5 4.5c0 1.5-1.2 2.5-2.7 2.5-1 0-1.8-.5-2.3-.5s-1.3.5-2.3.5C7.7 19.5 7.5 18.5 7.5 17Z"/></svg>',
-  palette: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20a8 8 0 1 1 8-8c0 2.5-1.5 3-3 3h-2a2 2 0 0 0-1.5 3.3c.5.6.2 1.7-1.5 1.7Z"/><circle cx="8" cy="9" r="1"/><circle cx="12" cy="7" r="1"/><circle cx="16" cy="9" r="1"/></svg>',
-  sparkle: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="m19 16 .8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16Z"/></svg>'
+  grid: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>',
+  heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20s-7-4.2-7-9.2A4 4 0 0 1 12 7a4 4 0 0 1 7 3.8C19 15.8 12 20 12 20Z"/></svg>',
+  speech: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8M8 12h5"/></svg>',
+  letters: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 10 5h4l5 14M7.5 14h9"/></svg>',
+  music: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18V6l10-2v11"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="15" r="2.5"/></svg>',
+  keyboard: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M6 10h.01M9 10h.01M12 10h.01M15 10h.01M18 10h.01M7 14h10"/></svg>',
+  paw: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="7" cy="9" r="2"/><circle cx="12" cy="7" r="2"/><circle cx="17" cy="9" r="2"/><path d="M7.5 17c0-2.5 2-4.5 4.5-4.5s4.5 2 4.5 4.5c0 1.5-1.2 2.5-2.7 2.5-1 0-1.8-.5-2.3-.5s-1.3.5-2.3.5C7.7 19.5 7.5 18.5 7.5 17Z"/></svg>',
+  palette: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20a8 8 0 1 1 8-8c0 2.5-1.5 3-3 3h-2a2 2 0 0 0-1.5 3.3c.5.6.2 1.7-1.5 1.7Z"/><circle cx="8" cy="9" r="1"/><circle cx="12" cy="7" r="1"/><circle cx="16" cy="9" r="1"/></svg>',
+  sparkle: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/></svg>',
+  heartSolid: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.5-7.5-9.8A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 3.5c0 5.3-7.5 9.8-7.5 9.8Z"/></svg>'
 };
+
+/* Original geometric / papercut picture-book SVG illustrations (zero system Emoji, zero external images) */
+const ILLUSTRATIONS = {
+  lucas: `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#FDF0D3"/>
+    <circle cx="94" cy="24" r="14" fill="#F6C873"/>
+    <rect x="18" y="54" width="84" height="26" rx="5" fill="#FFFDF8" stroke="#36261B" stroke-width="2.4"/>
+    <rect x="30" y="54" width="10" height="15" rx="2" fill="#36261B"/>
+    <rect x="52" y="54" width="10" height="15" rx="2" fill="#36261B"/>
+    <rect x="74" y="54" width="10" height="15" rx="2" fill="#36261B"/>
+    <circle cx="44" cy="36" r="15" fill="#E06D44" stroke="#36261B" stroke-width="2.4"/>
+    <polygon points="58,35 67,38 58,42" fill="#F6C873" stroke="#36261B" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="48" cy="33" r="2.3" fill="#36261B"/>
+    <path d="M22 24c4-5 10-5 14 0" stroke="#4E7E63" stroke-width="2.4" stroke-linecap="round"/>
+  </svg>`,
+  foxy: `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#FCEAE2"/>
+    <circle cx="24" cy="74" r="16" fill="#E8F2EB"/>
+    <polygon points="34,26 48,40 32,48" fill="#E06D44" stroke="#36261B" stroke-width="2.2" stroke-linejoin="round"/>
+    <polygon points="86,26 72,40 88,48" fill="#E06D44" stroke="#36261B" stroke-width="2.2" stroke-linejoin="round"/>
+    <polygon points="32,42 88,42 60,74" fill="#E06D44" stroke="#36261B" stroke-width="2.4" stroke-linejoin="round"/>
+    <polygon points="39,48 60,74 52,48" fill="#FFFDF8"/>
+    <polygon points="81,48 60,74 68,48" fill="#FFFDF8"/>
+    <circle cx="49" cy="49" r="2.4" fill="#36261B"/>
+    <circle cx="71" cy="49" r="2.4" fill="#36261B"/>
+    <circle cx="60" cy="72" r="3.4" fill="#36261B"/>
+  </svg>`,
+  digital: `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#E8F2EB"/>
+    <path d="M22 82V22M98 82V26" stroke="#4E7E63" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="44" cy="30" r="8" fill="#36261B"/>
+    <circle cx="76" cy="30" r="8" fill="#36261B"/>
+    <circle cx="60" cy="50" r="22" fill="#FFFDF8" stroke="#36261B" stroke-width="2.4"/>
+    <ellipse cx="51" cy="47" rx="5.5" ry="6.5" transform="rotate(-14 51 47)" fill="#36261B"/>
+    <ellipse cx="69" cy="47" rx="5.5" ry="6.5" transform="rotate(14 69 47)" fill="#36261B"/>
+    <circle cx="51" cy="46" r="1.8" fill="#FFFDF8"/>
+    <circle cx="69" cy="46" r="1.8" fill="#FFFDF8"/>
+    <ellipse cx="60" cy="56" rx="4" ry="2.6" fill="#36261B"/>
+  </svg>`,
+  daniel: `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#FDF0D3"/>
+    <circle cx="41" cy="31" r="8" fill="#E06D44" stroke="#36261B" stroke-width="2.2"/>
+    <circle cx="79" cy="31" r="8" fill="#E06D44" stroke="#36261B" stroke-width="2.2"/>
+    <circle cx="60" cy="51" r="22" fill="#F29B4B" stroke="#36261B" stroke-width="2.4"/>
+    <path d="M60 31v8M43 44l6 2M77 44l-6 2" stroke="#36261B" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="51" cy="49" r="2.4" fill="#36261B"/>
+    <circle cx="69" cy="49" r="2.4" fill="#36261B"/>
+    <ellipse cx="60" cy="58" rx="8" ry="6" fill="#FFFDF8"/>
+    <polygon points="57,55 63,55 60,59" fill="#36261B"/>
+    <circle cx="96" cy="24" r="4" fill="#4E7E63"/>
+    <path d="M100 24V13l8-2v4" stroke="#36261B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>`,
+  rhythm: `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#EAEFF6"/>
+    <rect x="24" y="42" width="72" height="30" rx="8" fill="#E06D44" stroke="#36261B" stroke-width="2.4"/>
+    <ellipse cx="60" cy="42" rx="36" ry="9" fill="#FFFDF8" stroke="#36261B" stroke-width="2.4"/>
+    <path d="M32 50l14 14 14-14 14 14 14-14" stroke="#FDF0D3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="42" cy="22" r="5" fill="#4E7E63"/>
+    <circle cx="60" cy="18" r="6" fill="#F29B4B"/>
+    <circle cx="78" cy="22" r="5" fill="#4F6482"/>
+  </svg>`,
+  momo: `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#FBE9E8"/>
+    <circle cx="41" cy="31" r="8" fill="#A97454" stroke="#36261B" stroke-width="2.2"/>
+    <circle cx="79" cy="31" r="8" fill="#A97454" stroke="#36261B" stroke-width="2.2"/>
+    <circle cx="60" cy="51" r="22" fill="#C48F6B" stroke="#36261B" stroke-width="2.4"/>
+    <circle cx="51" cy="48" r="2.4" fill="#36261B"/>
+    <circle cx="69" cy="48" r="2.4" fill="#36261B"/>
+    <ellipse cx="60" cy="58" rx="9" ry="7" fill="#FFFDF8"/>
+    <circle cx="60" cy="56" r="2.8" fill="#36261B"/>
+    <path d="M22 26c5-4 11-4 15 0M84 72c5-4 11-4 15 0" stroke="#E06D44" stroke-width="2.2" stroke-linecap="round"/>
+  </svg>`,
+  alma: `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#E8F2EB"/>
+    <path d="M36 74c0-18 14-28 30-28h6V26c0-6 5-10 11-10s10 4 10 10c0 5-4 9-9 9h-4v23c0 9-7 16-16 16H36Z" fill="#4E7E63" stroke="#36261B" stroke-width="2.4" stroke-linejoin="round"/>
+    <circle cx="84" cy="24" r="2.2" fill="#36261B"/>
+    <circle cx="48" cy="58" r="4" fill="#FDF0D3"/>
+    <circle cx="60" cy="55" r="3" fill="#FDF0D3"/>
+    <polygon points="28,22 31,29 38,30 33,35 34,42 28,38 22,42 23,35 18,30 25,29" fill="#F29B4B"/>
+  </svg>`,
+  pink: `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#FBE9E8"/>
+    <polygon points="30,30 56,48 30,66" fill="#E06D44" stroke="#36261B" stroke-width="2.4" stroke-linejoin="round"/>
+    <polygon points="90,30 64,48 90,66" fill="#E06D44" stroke="#36261B" stroke-width="2.4" stroke-linejoin="round"/>
+    <circle cx="60" cy="48" r="9" fill="#FFFDF8" stroke="#36261B" stroke-width="2.4"/>
+    <circle cx="30" cy="20" r="3.5" fill="#F29B4B"/>
+    <circle cx="92" cy="22" r="4" fill="#4E7E63"/>
+    <circle cx="60" cy="78" r="3.5" fill="#4F6482"/>
+  </svg>`,
+  garden: `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#FDF0D3"/>
+    <path d="M60 50v30" stroke="#4E7E63" stroke-width="3.5" stroke-linecap="round"/>
+    <ellipse cx="48" cy="68" rx="10" ry="5" transform="rotate(-22 48 68)" fill="#4E7E63" stroke="#36261B" stroke-width="2"/>
+    <circle cx="60" cy="24" r="9" fill="#FFFDF8" stroke="#36261B" stroke-width="2"/>
+    <circle cx="76" cy="36" r="9" fill="#FFFDF8" stroke="#36261B" stroke-width="2"/>
+    <circle cx="70" cy="52" r="9" fill="#FFFDF8" stroke="#36261B" stroke-width="2"/>
+    <circle cx="50" cy="52" r="9" fill="#FFFDF8" stroke="#36261B" stroke-width="2"/>
+    <circle cx="44" cy="36" r="9" fill="#FFFDF8" stroke="#36261B" stroke-width="2"/>
+    <circle cx="60" cy="39" r="9" fill="#E06D44" stroke="#36261B" stroke-width="2.2"/>
+  </svg>`,
+  tiny: `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#E8F2EB"/>
+    <rect x="36" y="34" width="38" height="38" rx="14" fill="#4E7E63" stroke="#36261B" stroke-width="2.4"/>
+    <polygon points="36,42 26,38 36,52" fill="#F29B4B" stroke="#36261B" stroke-width="2" stroke-linejoin="round"/>
+    <polygon points="36,56 26,54 36,66" fill="#F29B4B" stroke="#36261B" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="59" cy="46" r="2.6" fill="#FFFDF8"/>
+    <path d="M53 56c4 3 10 3 14 0" stroke="#FFFDF8" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="90" cy="30" r="4.5" fill="#E06D44"/>
+    <path d="M94.5 30V18l9-2v4" stroke="#36261B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>`,
+  smash: `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#EAEFF6"/>
+    <rect x="20" y="38" width="24" height="24" rx="5" fill="#FFFDF8" stroke="#36261B" stroke-width="2.4"/>
+    <rect x="48" y="32" width="24" height="24" rx="5" fill="#E06D44" stroke="#36261B" stroke-width="2.4"/>
+    <rect x="76" y="40" width="24" height="24" rx="5" fill="#F29B4B" stroke="#36261B" stroke-width="2.4"/>
+    <circle cx="32" cy="22" r="4" fill="#4E7E63"/>
+    <polygon points="88,18 93,26 83,26" fill="#4F6482"/>
+    <path d="M26 76h68" stroke="#36261B" stroke-width="2.4" stroke-linecap="round"/>
+  </svg>`,
+  keyboardsmash: `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#E8F2EB"/>
+    <rect x="18" y="34" width="84" height="40" rx="8" fill="#FFFDF8" stroke="#36261B" stroke-width="2.4"/>
+    <rect x="26" y="42" width="14" height="10" rx="2.5" fill="#E06D44"/>
+    <rect x="44" y="42" width="14" height="10" rx="2.5" fill="#4F6482"/>
+    <rect x="62" y="42" width="14" height="10" rx="2.5" fill="#F29B4B"/>
+    <rect x="80" y="42" width="14" height="10" rx="2.5" fill="#4E7E63"/>
+    <rect x="34" y="57" width="52" height="9" rx="3" fill="#36261B"/>
+    <circle cx="60" cy="20" r="5" fill="#E06D44"/>
+  </svg>`,
+  keysplash: `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#FDF0D3"/>
+    <path d="M24 68a36 36 0 0 1 72 0" stroke="#E06D44" stroke-width="6" stroke-linecap="round"/>
+    <path d="M34 68a26 26 0 0 1 52 0" stroke="#F29B4B" stroke-width="6" stroke-linecap="round"/>
+    <path d="M44 68a16 16 0 0 1 32 0" stroke="#4E7E63" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="24" cy="26" r="4" fill="#4F6482"/>
+    <circle cx="96" cy="28" r="5" fill="#E06D44"/>
+  </svg>`,
+  colors: `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#FCEAE2"/>
+    <circle cx="42" cy="48" r="18" fill="#E06D44" stroke="#36261B" stroke-width="2.4"/>
+    <rect x="54" y="34" width="28" height="28" rx="6" fill="#4E7E63" stroke="#36261B" stroke-width="2.4"/>
+    <polygon points="74,22 96,60 52,60" fill="#F29B4B" stroke="#36261B" stroke-width="2.4" stroke-linejoin="round"/>
+  </svg>`
+};
+
+const FALLBACK_ILLUSTRATION = `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+  <rect width="120" height="96" fill="#FAF1E0"/>
+  <rect x="26" y="22" width="68" height="52" rx="8" fill="#FFFDF8" stroke="#36261B" stroke-width="2.4"/>
+  <circle cx="48" cy="46" r="10" fill="#E06D44"/>
+  <rect x="64" y="38" width="18" height="18" rx="4" fill="#4E7E63"/>
+</svg>`;
 
 const els = {
   categories: document.getElementById('categories'),
-  mobileCategories: document.getElementById('mobileCategories'),
   platform: document.getElementById('platform'),
   language: document.getElementById('language'),
   verification: document.getElementById('verification'),
@@ -200,6 +349,8 @@ const els = {
   search: document.getElementById('search'),
   clearSearch: document.getElementById('clearSearch'),
   resetTop: document.getElementById('resetTop'),
+  toggleFilters: document.getElementById('toggleFilters'),
+  filterPanel: document.getElementById('filterPanel'),
   cards: document.getElementById('cards'),
   resultCount: document.getElementById('resultCount'),
   categoryHint: document.getElementById('categoryHint'),
@@ -209,10 +360,6 @@ const els = {
   allCount: document.getElementById('allCount'),
   footerMeta: document.getElementById('footerMeta'),
   repoLink: document.getElementById('repoLink'),
-  sidebar: document.getElementById('sidebar'),
-  drawerBackdrop: document.getElementById('drawerBackdrop'),
-  closeDrawer: document.getElementById('closeDrawer'),
-  openDrawer: document.getElementById('openDrawer'),
   detailDialog: document.getElementById('detailDialog'),
   modalBody: document.getElementById('modalBody'),
   closeDialog: document.getElementById('closeDialog'),
@@ -220,7 +367,7 @@ const els = {
   enSwitch: document.getElementById('enSwitch')
 };
 
-const state = { ...DEFAULT_STATE };
+const state = { ...DEFAULT_STATE, layout: 'grid' };
 let data = null;
 let optionsLocale = null;
 
@@ -257,11 +404,8 @@ function statusClass(status) {
 }
 
 function thumb(resource, extra = '') {
-  return `<div class="thumb ${extra}" style="--theme:${escapeAttr(resource.media.theme)}">
-    <span class="spark" aria-hidden="true">✦</span>
-    <span class="art" aria-hidden="true">${escapeHtml(resource.media.emoji)}</span>
-    <span class="art-small" aria-hidden="true">${escapeHtml(resource.media.accent)}</span>
-  </div>`;
+  const svg = ILLUSTRATIONS[resource.id] || FALLBACK_ILLUSTRATION;
+  return `<div class="thumb ${extra}">${svg}</div>`;
 }
 
 function categoryNames(resource) {
@@ -283,7 +427,6 @@ function hydrateStaticText() {
   els.search.placeholder = state.locale === 'zh'
     ? '搜索中文儿歌、Lucas、随便敲键盘…'
     : 'Search titles, songs, animals, keyboard…';
-  els.openDrawer.querySelector('span').textContent = t('filterButton');
   els.zhSwitch.classList.toggle('active', state.locale === 'zh');
   els.enSwitch.classList.toggle('active', state.locale === 'en');
   els.zhSwitch.setAttribute('aria-pressed', String(state.locale === 'zh'));
@@ -304,12 +447,6 @@ function mountCategories() {
       <span class="cat-num">${categoryCount(data.resources, category.id)}</span>
     </button>
   `).join('');
-  els.mobileCategories.innerHTML = data.categories.map((category) => `
-    <button class="mobile-cat" type="button" data-cat="${escapeAttr(category.id)}" aria-pressed="false">
-      <span aria-hidden="true">${ICONS[category.icon] || ICONS.grid}</span>
-      <span>${escapeHtml(pickText(category.name))}</span>
-    </button>
-  `).join('');
 }
 
 function updateCategories() {
@@ -318,12 +455,8 @@ function updateCategories() {
     const active = state.category === category.id;
     button.classList.toggle('active', active);
     button.setAttribute('aria-pressed', String(active));
-    const name = button.querySelector('.cat-name') || button.querySelector('span:last-child');
-    if (name && button.classList.contains('cat-btn')) name.textContent = pickText(category.name);
-    else if (button.classList.contains('mobile-cat')) {
-      const label = button.querySelector('span:last-child');
-      if (label) label.textContent = pickText(category.name);
-    }
+    const name = button.querySelector('.cat-name');
+    if (name) name.textContent = pickText(category.name);
     const count = button.querySelector('.cat-num');
     if (count) count.textContent = categoryCount(data.resources, category.id);
   });
@@ -367,28 +500,39 @@ function renderCard(resource) {
     .map((id) => `<span class="pill category">${escapeHtml(pickText(categoryById(data.categories, id).name))}</span>`)
     .join('');
   const family = resource.familyPreference === 'liked'
-    ? `<span class="family-badge">♥ ${escapeHtml(preferenceLabel(data, resource.familyPreference, state.locale))}</span>`
+    ? `<span class="family-badge">${ICONS.heartSolid}${escapeHtml(preferenceLabel(data, resource.familyPreference, state.locale))}</span>`
     : '';
-  return `<article class="resource-card" data-id="${escapeAttr(resource.id)}">
+  const isHero = resource.tier === 'featured' && state.layout === 'grid';
+  const issues = resource.verification.issues || [];
+  const issueNote = issues.length
+    ? `<p class="card-note${resource.verification.status === 'issue_reported' ? ' is-warning' : ''}">${escapeHtml(t('boundaryPrefix'))}${escapeHtml(pickText(issues[0]))}${issues.length > 1 ? escapeHtml(formatCount(t('moreIssues'), issues.length - 1)) : ''}</p>`
+    : '';
+
+  return `<article class="resource-card${isHero ? ' is-featured-hero' : ''}" data-id="${escapeAttr(resource.id)}">
     ${thumb(resource)}
-    <div class="card-info">
+    <div class="card-main">
       <div class="card-top">
         <span class="tier-badge tier-${escapeAttr(resource.tier)}">${escapeHtml(tierLabel(data, resource.tier, state.locale))}</span>
         ${family}
-        <span class="card-title">${escapeHtml(pickText(resource.name))}</span>
+        <span class="status ${statusClass(resource.verification.status)}"><span class="status-dot"></span>${escapeHtml(verificationLabel(data, resource.verification.status, state.locale))}</span>
       </div>
+      <h3 class="card-title">${escapeHtml(pickText(resource.name))}</h3>
       <p class="card-description">${escapeHtml(pickText(resource.summary))}</p>
       <div class="pills">
         ${categoryPills}
         <span class="pill lang">${escapeHtml(languageLabel(data, resource.contentLanguages, state.locale))}</span>
         <span class="pill">${escapeHtml(platforms)}</span>
-        <span class="status ${statusClass(resource.verification.status)}"><span class="status-dot"></span>${escapeHtml(verificationLabel(data, resource.verification.status, state.locale))}</span>
       </div>
+      ${issueNote}
+      ${state.layout === 'grid' ? `<div class="card-actions">
+        <a class="primary" href="${escapeAttr(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(entryLabel(data, resource, state.locale))} ↗</a>
+        <button type="button" class="secondary-link" data-detail="${escapeAttr(resource.id)}">${escapeHtml(t('viewDetail'))}</button>
+      </div>` : ''}
     </div>
-    <div class="card-actions">
+    ${state.layout !== 'grid' ? `<div class="card-actions">
       <a class="primary" href="${escapeAttr(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(entryLabel(data, resource, state.locale))} ↗</a>
       <button type="button" class="secondary-link" data-detail="${escapeAttr(resource.id)}">${escapeHtml(t('viewDetail'))}</button>
-    </div>
+    </div>` : ''}
   </article>`;
 }
 
@@ -423,7 +567,12 @@ function updateViewSwitch() {
 
 function emptyState() {
   return `<div class="state-box">
-    <div class="state-icon" aria-hidden="true">🔎</div>
+    <svg class="state-svg" viewBox="0 0 84 72" fill="none" aria-hidden="true">
+      <rect x="10" y="14" width="64" height="44" rx="8" fill="#FAF1E0" stroke="#36261B" stroke-width="2.2"/>
+      <path d="M42 16v40" stroke="#36261B" stroke-width="2"/>
+      <circle cx="52" cy="36" r="11" fill="#FFFDF8" stroke="#E06D44" stroke-width="2.5"/>
+      <path d="m60 44 9 9" stroke="#E06D44" stroke-width="3" stroke-linecap="round"/>
+    </svg>
     <strong>${escapeHtml(t('emptyTitle'))}</strong>
     <p>${escapeHtml(t('emptySub'))}</p>
     <button class="ghost-btn" type="button" data-reset-filters>${escapeHtml(t('reset'))}</button>
@@ -460,7 +609,10 @@ function loadError(error) {
   console.error(error);
   els.cards.className = 'resource-list';
   els.cards.innerHTML = `<div class="state-box">
-    <div class="state-icon" aria-hidden="true">⚠️</div>
+    <svg class="state-svg" viewBox="0 0 84 72" fill="none" aria-hidden="true">
+      <rect x="14" y="12" width="56" height="48" rx="8" fill="#FBE9E8" stroke="#A4444C" stroke-width="2.2"/>
+      <path d="M42 26v14M42 46v2" stroke="#A4444C" stroke-width="3" stroke-linecap="round"/>
+    </svg>
     <strong>${escapeHtml(t('loadErrorTitle'))}</strong>
     <p>${escapeHtml(t('loadErrorBody'))}</p>
     <button class="primary" type="button" data-retry>${escapeHtml(t('retry'))}</button>
@@ -481,7 +633,7 @@ function openDetails(id) {
     ? `<section class="detail-section"><h3>${escapeHtml(t('learningFocus'))}</h3><p>${escapeHtml(pickText(resource.learningFocus))}</p></section>`
     : '';
   const family = resource.familyPreference === 'liked'
-    ? `<span class="family-badge">♥ ${escapeHtml(preferenceLabel(data, resource.familyPreference, state.locale))}</span>`
+    ? `<span class="family-badge">${ICONS.heartSolid}${escapeHtml(preferenceLabel(data, resource.familyPreference, state.locale))}</span>`
     : `<span class="tier-badge tier-${escapeAttr(resource.tier)}">${escapeHtml(preferenceLabel(data, resource.familyPreference, state.locale))}</span>`;
   const sources = resource.sourceEvidence.map((source) => `<a class="url" href="${escapeAttr(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.label)} ↗</a>`).join(' ');
   els.modalBody.innerHTML = `
@@ -499,9 +651,9 @@ function openDetails(id) {
       </div>
     </div>
     <div class="facts">
-      <div class="fact"><b>${escapeHtml(t('platformFact'))}</b>${escapeHtml(resource.platforms.map((id) => platformLabel(data, id, state.locale)).join(' / '))}</div>
+      <div class="fact"><b>${escapeHtml(t('platformFact'))}</b>${escapeHtml(resource.platforms.map((item) => platformLabel(data, item, state.locale)).join(' / '))}</div>
       <div class="fact"><b>${escapeHtml(t('languageFact'))}</b>${escapeHtml(languageLabel(data, resource.contentLanguages, state.locale))}</div>
-      <div class="fact"><b>${escapeHtml(t('categoryFact'))}</b>${categories}</div>
+      <div class="fact"><b>${escapeHtml(t('categoryFact'))}</b><div class="pills">${categories}</div></div>
       <div class="fact"><b>${escapeHtml(t('pricingFact'))}</b>${escapeHtml(pricingLabel(data, resource.pricing.status, state.locale))}</div>
       <div class="fact"><b>${escapeHtml(t('entryFact'))}</b>${escapeHtml(entryLabel(data, resource, state.locale))}</div>
       <div class="fact"><b>${escapeHtml(t('checkedFact'))}</b>${escapeHtml(resource.verification.checkedAt)}</div>
@@ -566,20 +718,6 @@ function openInfoModal(type) {
   els.detailDialog.showModal();
 }
 
-function setDrawer(open) {
-  els.sidebar.classList.toggle('open', open);
-  els.drawerBackdrop.hidden = !open;
-  els.drawerBackdrop.classList.toggle('open', open);
-  document.body.classList.toggle('drawer-open', open);
-  els.openDrawer.setAttribute('aria-expanded', String(open));
-  if (open) {
-    const firstCategory = els.sidebar.querySelector('[data-cat]');
-    if (firstCategory) firstCategory.focus({ preventScroll: true });
-  } else {
-    els.openDrawer.focus({ preventScroll: true });
-  }
-}
-
 function bindEvents() {
   els.search.addEventListener('input', (event) => {
     state.search = event.target.value;
@@ -592,6 +730,10 @@ function bindEvents() {
     els.search.focus();
   });
   els.resetTop.addEventListener('click', resetFilters);
+  els.toggleFilters.addEventListener('click', () => {
+    const isOpen = els.filterPanel.classList.toggle('open');
+    els.toggleFilters.setAttribute('aria-expanded', String(isOpen));
+  });
   for (const key of ['platform', 'language', 'verification', 'sort']) {
     els[key].addEventListener('change', (event) => {
       state[key] = event.target.value;
@@ -614,15 +756,9 @@ function bindEvents() {
     state.locale = 'en';
     render();
   });
-  els.openDrawer.addEventListener('click', () => setDrawer(true));
-  els.closeDrawer.addEventListener('click', () => setDrawer(false));
-  els.drawerBackdrop.addEventListener('click', () => setDrawer(false));
   els.closeDialog.addEventListener('click', () => els.detailDialog.close());
   els.detailDialog.addEventListener('click', (event) => {
     if (event.target === els.detailDialog) els.detailDialog.close();
-  });
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && els.sidebar.classList.contains('open')) setDrawer(false);
   });
   document.addEventListener('click', (event) => {
     const target = event.target;
@@ -630,7 +766,6 @@ function bindEvents() {
     if (category) {
       state.category = category.dataset.cat;
       render();
-      if (window.matchMedia('(max-width: 760px)').matches) setDrawer(false);
       return;
     }
     if (target.closest('[data-reset-filters]')) {
@@ -648,7 +783,6 @@ function bindEvents() {
     }
     const modal = target.closest('[data-modal]');
     if (modal) {
-      if (els.sidebar.classList.contains('open')) setDrawer(false);
       openInfoModal(modal.dataset.modal);
       return;
     }

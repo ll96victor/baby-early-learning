@@ -12,8 +12,8 @@
 ## 2. 首版范围
 
 - 固定 14 条资源，来自《02-资源审计与实施规划.md》的审计结论。
-- 桌面端 B 型布局：左侧分类与筛选，右侧横向资源列表；奶油白与薄荷绿。
-- 手机端分类置顶，筛选收进抽屉。
+- 全宽呼吸排布（B1 精装绘本触感卡片风）：顶部书签式分类胶囊条，精选条目（Lucas）以主故事大卡呈现，其余条目支持双列画册与紧凑列表切换；燕麦奶油底色与暖棕墨色，内置原创几何绘本 SVG 插画。
+- 手机端分类书签横向滑动，筛选与排序收进可折叠面板。
 - 保留搜索、分类、平台筛选、内容语言筛选、验证状态筛选、精选 / 中文优先 / 名称排序、列表 / 宫格、双语切换、详情弹窗。
 - 纯静态站点，部署到 GitHub Pages。
 
@@ -114,8 +114,8 @@
 
 ## 12. 发布与校验
 
-- 线上地址：https://ll96victor.github.io/baby-early-learning-hub/
-- 仓库地址：https://github.com/ll96victor/baby-early-learning-hub
+- 线上地址：https://ll96victor.github.io/baby-early-learning/
+- 仓库地址：https://github.com/ll96victor/baby-early-learning
 - GitHub Pages：`main` 分支、仓库根目录。
 - 每次修改数据必须通过：`node tools/validate.mjs`、`node --test`、`node tools/sync-readme.mjs --check`。
 - README 资源清单由同一数据源生成，不接受手工改表。

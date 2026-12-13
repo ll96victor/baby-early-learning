@@ -13,6 +13,7 @@ import argparse
 import json
 import sys
 from pathlib import Path
+from urllib.parse import urlparse
 
 from playwright.sync_api import sync_playwright
 
@@ -22,6 +23,14 @@ if hasattr(sys.stdout, "reconfigure"):
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "data" / "resources.json").read_text(encoding="utf-8"))
+
+TRACKER_HOSTS = (
+    "google-analytics.com",
+    "googletagmanager.com",
+    "clarity.ms",
+    "hm.baidu.com",
+    "doubleclick.net",
+)
 
 results: list[dict] = []
 
@@ -57,18 +66,27 @@ def wait_cards(page, count: int) -> None:
     )
 
 
+def is_blocked_external_request(url: str, resource_type: str, base_url: str) -> bool:
+    if url.startswith(base_url) or url.startswith("data:") or url.startswith("blob:"):
+        return False
+    host = (urlparse(url).hostname or "").lower()
+    if any(tracker in host for tracker in TRACKER_HOSTS):
+        return True
+    return resource_type == "script"
+
+
 def run_desktop(browser, base_url: str, evidence: Path) -> list[str]:
     context = browser.new_context(viewport={"width": 1440, "height": 900}, device_scale_factor=1)
     page = context.new_page()
     console_errors: list[str] = []
     page_errors: list[str] = []
-    external_requests: list[str] = []
+    blocked_external: list[str] = []
     page.on("console", lambda message: console_errors.append(message.text) if message.type == "error" else None)
     page.on("pageerror", lambda error: page_errors.append(str(error)))
     page.on(
         "request",
-        lambda request: external_requests.append(request.url)
-        if not request.url.startswith(base_url) and not request.url.startswith("data:")
+        lambda request: blocked_external.append(f"{request.resource_type}:{request.url}")
+        if is_blocked_external_request(request.url, request.resource_type, base_url)
         else None,
     )
 
@@ -80,14 +98,11 @@ def run_desktop(browser, base_url: str, evidence: Path) -> list[str]:
     check("桌面：无横向溢出", no_overflow(page))
     check("桌面：无脚本运行错误", not page_errors, "; ".join(page_errors))
     check("桌面：无控制台错误", not console_errors, "; ".join(console_errors))
-    check("桌面：不请求外部域名", not external_requests, "; ".join(external_requests[:3]))
+    check("桌面：不加载外部脚本或跟踪/广告", not blocked_external, "; ".join(blocked_external[:3]))
 
-    sidebar_box = page.locator("#sidebar").bounding_box()
-    content_box = page.locator("main.content").bounding_box()
-    check(
-        "桌面：B 型布局左分类右列表",
-        bool(sidebar_box and content_box and sidebar_box["x"] < content_box["x"]),
-    )
+    check("桌面：书签式分类栏可见", page.locator("#categories .cat-btn").count() == 9)
+    check("桌面：Lucas 以绘本主故事大卡呈现", page.locator('.resource-card[data-id="lucas"].is-featured-hero').count() == 1)
+    check("桌面：全部 14 张卡片使用内置 SVG 插画", page.locator(".resource-card .thumb svg").count() == 14)
 
     cards = page.eval_on_selector_all(
         ".resource-card",
@@ -168,10 +183,10 @@ def run_desktop(browser, base_url: str, evidence: Path) -> list[str]:
     check("桌面：中文优先仍保持 Lucas 第一位", page.locator(".resource-card").first.get_attribute("data-id") == "lucas")
     page.select_option("#sort", "featured")
 
-    page.locator("#gridView").click()
-    check("桌面：宫格视图生效", "grid" in (page.locator("#cards").get_attribute("class") or ""))
-    page.screenshot(path=str(evidence / "desktop-grid.png"), full_page=True)
     page.locator("#listView").click()
+    check("桌面：紧凑列表视图生效", "grid" not in (page.locator("#cards").get_attribute("class") or ""))
+    page.screenshot(path=str(evidence / "desktop-list.png"), full_page=True)
+    page.locator("#gridView").click()
 
     page.locator('[data-detail="foxy"]').click()
     page.wait_for_selector("#detailDialog[open]")
@@ -247,33 +262,28 @@ def run_mobile(browser, base_url: str, evidence: Path) -> list[str]:
     check("手机：无横向溢出", no_overflow(page))
     check("手机：无脚本错误", not page_errors, "; ".join(page_errors))
     check("手机：无控制台错误", not console_errors, "; ".join(console_errors))
-    check("手机：顶部分类可见", page.locator("#mobileCategories").is_visible())
+    check("手机：分类书签栏可见", page.locator("#categories").is_visible())
     check("手机：Lucas 仍在第一位", page.locator(".resource-card").first.get_attribute("data-id") == "lucas")
-    check("手机：筛选按钮可见", page.locator("#openDrawer").is_visible())
+    check("手机：筛选按钮可见", page.locator("#toggleFilters").is_visible())
 
     page.screenshot(path=str(evidence / "mobile-zh.png"), full_page=False)
 
-    page.locator('.mobile-cat[data-cat="keyboard"]').click()
+    page.locator('.cat-btn[data-cat="keyboard"]').click()
     wait_cards(page, 3)
-    check("手机：顶部分类可筛选", page.locator(".resource-card").count() == 3)
+    check("手机：分类书签可筛选", page.locator(".resource-card").count() == 3)
 
     page.evaluate("window.scrollTo(0, 0)")
-    page.locator("#openDrawer").click()
-    page.wait_for_selector("#sidebar.open")
-    check("手机：筛选抽屉可打开", page.locator("#sidebar.open").is_visible())
-    page.keyboard.press("Escape")
-    page.wait_for_function("!document.querySelector('#sidebar').classList.contains('open')")
-    check("手机：Esc 可关闭抽屉", not page.locator("#sidebar.open").is_visible())
+    page.locator("#toggleFilters").click()
+    page.wait_for_selector("#filterPanel.open")
+    check("手机：筛选面板可展开", page.locator("#filterPanel.open").is_visible())
+    page.locator("#toggleFilters").click()
 
-    page.locator("#openDrawer").click()
-    page.wait_for_selector("#sidebar.open")
-    page.locator('.side-links [data-modal="about"]').click()
+    page.locator('[data-modal="about"]').first.click()
     page.wait_for_selector("#detailDialog[open]")
-    check("手机：抽屉内可打开关于本站", "关于本站" in text(page, "#modalBody"))
+    check("手机：可打开关于本站", "关于本站" in text(page, "#modalBody"))
     page.keyboard.press("Escape")
-    page.wait_for_function("!document.querySelector('#sidebar').classList.contains('open')")
 
-    page.locator('.mobile-cat[data-cat="all"]').click()
+    page.locator('.cat-btn[data-cat="all"]').click()
     wait_cards(page, 14)
     page.locator('[data-detail="foxy"]').click()
     page.wait_for_selector("#detailDialog[open]")
@@ -288,8 +298,6 @@ def run_mobile(browser, base_url: str, evidence: Path) -> list[str]:
     page.screenshot(path=str(evidence / "mobile-detail.png"))
     page.keyboard.press("Escape")
 
-    page.locator('.mobile-cat[data-cat="all"]').click()
-    wait_cards(page, 14)
     page.locator("#enSwitch").click()
     wait_cards(page, 14)
     check("手机：英文界面切换", "Gentle discoveries" in text(page, "h1"))

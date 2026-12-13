@@ -11,13 +11,13 @@
 - 页面：`index.html`（本地服务器或 GitHub Pages）
 - 运行环境：现代浏览器；本地预览需要 Python 3 或 Node 18+
 - 无后端、无账号、无数据库、无自动抓取
-- 线上地址：https://ll96victor.github.io/baby-early-learning-hub/
-- 仓库：https://github.com/ll96victor/baby-early-learning-hub
+- 线上地址：https://ll96victor.github.io/baby-early-learning/
+- 仓库：https://github.com/ll96victor/baby-early-learning
 
 ## 主要功能
 
 1. 14 条资源卡片，按精选 / 待验证 / 观察分层展示，Lucas 固定首页第一位。
-2. 左侧分类与筛选（桌面）、顶部横向分类与筛选抽屉（手机）。
+2. 顶部书签式分类条，搜索、平台、内容语言与验证状态筛选（手机端可折叠展开）。
 3. 搜索、平台筛选、内容语言筛选、验证状态筛选。
 4. 精选优先 / 中文优先 / 名称排序；列表 / 宫格切换。
 5. 简中 / English 界面切换，资源内容语言独立标注。
@@ -78,4 +78,3 @@ python tools/e2e_check.py --base-url http://127.0.0.1:8000
 - 改资源或分类：同步 README 资源表、更新 `specs.md` 中受影响的稳定事实（如有）。
 - 改页面功能或用户流程：更新 README 使用说明、维护文档变更记录、本入口说明。
 - 改部署方式：更新维护文档第 6 节和 README 的线上地址。
-- 每轮实施在 `answers/` 生成回答文件。

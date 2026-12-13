@@ -2,13 +2,13 @@
 
 面向 0～3 岁家庭的早教互动资源导航。收录 14 条真实入口，用中文和 English 说明玩法、语言、平台、价格核查程度、验证状态与家庭反馈，帮助家长先判断“怎么打开、有没有声音、有没有中文”，再决定要不要试。
 
-- 在线网站：https://ll96victor.github.io/baby-early-learning-hub/
-- GitHub 仓库：https://github.com/ll96victor/baby-early-learning-hub
+- 在线网站：https://ll96victor.github.io/baby-early-learning/
+- GitHub 仓库：https://github.com/ll96victor/baby-early-learning
 
 ## 功能特性
 
 - 14 条资源，按“精选 / 待验证 / 观察”三个展示分层排序；Lucas Baby Games 固定第一位，并标明这是本家庭的正面体验。
-- 桌面端保留 B 型布局：左侧分类与筛选，右侧横向资源列表；手机端分类置顶，筛选收进抽屉。
+- 采用「B1 · 精装绘本触感卡片风」全宽呼吸排布：顶部书签式分类条，精选条目以主故事大卡呈现，其余条目支持双列画册与紧凑列表切换；手机端分类可横向滑动，筛选收进折叠面板。
 - 支持搜索、按兴趣分类、按平台、内容语言和验证状态筛选，支持精选优先、中文优先、名称排序，以及列表 / 宫格切换。
 - 中文 / English 界面切换；界面语言与资源实际语言分开标注。
 - 入口按真实类型区分：开始体验、查看商店、查看项目、查看官方页面。源码仓库不会显示成“直接玩”。
@@ -27,8 +27,8 @@
 直接访问线上网站，或把仓库克隆到本地：
 
 ```bash
-git clone https://github.com/ll96victor/baby-early-learning-hub.git
-cd baby-early-learning-hub
+git clone https://github.com/ll96victor/baby-early-learning.git
+cd baby-early-learning
 python -m http.server 8000
 ```
 
@@ -72,9 +72,9 @@ http://localhost:8000/
 
 ### 手机端
 
-- 你做什么：点击搜索框旁的“筛选”。
-- 它做什么：从左侧打开筛选抽屉。
-- 你看到什么：选择分类或筛选后自动关闭抽屉；也可以点遮罩或按 Esc 关闭。
+- 你做什么：点击搜索框旁的“筛选与排序”。
+- 它做什么：展开筛选与排序面板。
+- 你看到什么：可按平台、内容语言、验证状态和排序方式过滤，页面保持零横向溢出。
 
 ## 工作原理
 
@@ -101,7 +101,7 @@ http://localhost:8000/
 ## 项目结构
 
 ```text
-baby-early-learning-hub/
+baby-early-learning/
 ├── index.html                 # 页面骨架
 ├── assets/
 │   ├── styles.css             # 设计 token 与响应式样式

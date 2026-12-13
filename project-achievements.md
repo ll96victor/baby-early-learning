@@ -44,5 +44,5 @@
 - 数据校验：`node tools/validate.mjs`
 - 自动化测试：`node --test`（27/27）
 - 浏览器验收：`python tools/e2e_check.py --base-url ...`（54/54，明细见本地 `.tmpfiles/evidence/e2e-report.json`）
-- 线上地址：https://ll96victor.github.io/baby-early-learning-hub/
+- 线上地址：https://ll96victor.github.io/baby-early-learning/
 - 首版提交号：以 `git log --oneline -1` 的输出为准
