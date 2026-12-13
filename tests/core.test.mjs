@@ -17,8 +17,11 @@ import {
 const data = loadData();
 const ids = (list) => list.map((resource) => resource.id);
 
-test('分类筛选：家庭喜欢只有 Lucas', () => {
-  assert.deepEqual(ids(filterResources(data, { ...DEFAULT_STATE, category: 'liked' })), ['lucas']);
+test('分类筛选：家庭喜欢包含 Lucas 及同系列', () => {
+  const likedIds = ids(filterResources(data, { ...DEFAULT_STATE, category: 'liked' }));
+  assert.ok(likedIds.includes('lucas'));
+  assert.ok(likedIds.includes('colors'));
+  assert.equal(likedIds.length, data.resources.filter((r) => r.familyPreference === 'liked').length);
 });
 
 test('分类筛选：随便敲键盘包含 BabySmash 与新增键盘资源', () => {
@@ -42,7 +45,8 @@ test('内容语言筛选不会把界面语言混进资源语言', () => {
   const both = ids(filterResources(data, { ...DEFAULT_STATE, language: 'zh-en' }));
   assert.deepEqual(both, ['foxy']);
   const none = ids(filterResources(data, { ...DEFAULT_STATE, language: 'none' }));
-  assert.deepEqual(new Set(none), new Set(['rhythm', 'keysplash', 'keyboardsmash', 'smash']));
+  const expectedNone = data.resources.filter((r) => r.contentLanguages.includes('none')).map((r) => r.id);
+  assert.deepEqual(new Set(none), new Set(expectedNone));
 });
 
 test('平台筛选：Windows 条目包含商店与源码项目', () => {
@@ -61,7 +65,9 @@ test('验证状态筛选：有异常记录数量与数据源一致', () => {
 
 test('搜索支持英文名称、中文分类与大小写', () => {
   assert.deepEqual(ids(filterResources(data, { ...DEFAULT_STATE, search: 'BabySmash' })), ['smash']);
-  assert.deepEqual(ids(filterResources(data, { ...DEFAULT_STATE, search: 'LUCAS' })), ['lucas']);
+  const lucasMatches = ids(filterResources(data, { ...DEFAULT_STATE, search: 'LUCAS' }));
+  assert.ok(lucasMatches.includes('lucas'));
+  assert.ok(lucasMatches.includes('colors'));
   const keyboard = ids(filterResources(data, { ...DEFAULT_STATE, search: '随便敲键盘' }));
   for (const id of ['smash', 'keyboardsmash', 'keysplash']) {
     assert.ok(keyboard.includes(id));
@@ -127,4 +133,10 @@ test('筛选标签与计数', () => {
     watch: data.resources.filter((r) => r.tier === 'watch').length
   };
   assert.deepEqual(counts, expectedCounts);
+});
+
+test('排序：newest 将最新收录排在前面', () => {
+  const newest = sortResources(data.resources, 'newest', 'zh');
+  assert.equal(newest.length, data.resources.length);
+  assert.equal(newest[0].addedAt, '2026-12-13');
 });

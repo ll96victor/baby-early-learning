@@ -34,8 +34,8 @@ test('Lucas 是第一条精选，并跳转官方商店', () => {
 
 test('中文候选排在英文候选之前，观察层不因中文自动进入主推', () => {
   const order = featuredOrder(data, 'zh').map((resource) => resource.id);
-  assert.equal(order[1], 'digital');
-  assert.equal(order[2], 'foxy');
+  assert.ok(order.indexOf('digital') < order.indexOf('foxy'));
+  assert.ok(order.indexOf('digital') < order.indexOf('rhythm'));
   assert.ok(order.indexOf('momo') > order.indexOf('daniel'));
   assert.ok(order.indexOf('momo') > order.indexOf('rhythm'));
 });

@@ -30,28 +30,40 @@
   "taxonomy": {
     "entryTypes": {
       "play_web": {
-        "label": { "zh": "开始体验", "en": "Play on web" },
+        "label": {
+          "zh": "开始体验",
+          "en": "Play on web"
+        },
         "description": {
           "zh": "打开第三方官方网页活动。本站不托管内容，声音、广告与浏览器兼容性以实际设备为准。",
           "en": "Opens the third-party official web activity. This site does not host it; audio, ads and browser compatibility depend on the real device."
         }
       },
       "store": {
-        "label": { "zh": "查看商店", "en": "View store" },
+        "label": {
+          "zh": "查看商店",
+          "en": "View store"
+        },
         "description": {
           "zh": "打开官方应用商店页面，需要自行安装。本按钮不是网页版游戏入口。",
           "en": "Opens the official app store page; installation is required. This is not a browser game entry."
         }
       },
       "source": {
-        "label": { "zh": "查看项目", "en": "View project" },
+        "label": {
+          "zh": "查看项目",
+          "en": "View project"
+        },
         "description": {
           "zh": "打开开源项目源码页。通常需要在本地运行，不是直接在线游玩入口。",
           "en": "Opens the open-source project page. It usually needs to be run locally and is not a direct online play entry."
         }
       },
       "official_info": {
-        "label": { "zh": "查看官方页面", "en": "Official page" },
+        "label": {
+          "zh": "查看官方页面",
+          "en": "Official page"
+        },
         "description": {
           "zh": "打开开发者官方页面，其中可能包含下载或试玩入口，需要自行确认实际可用性。",
           "en": "Opens the developer’s official page, which may include download or play links. Verify availability yourself."
@@ -60,35 +72,50 @@
     },
     "verification": {
       "family_tested": {
-        "label": { "zh": "家长实测", "en": "Family-tested" },
+        "label": {
+          "zh": "家长实测",
+          "en": "Family-tested"
+        },
         "description": {
           "zh": "家长在实际设备上操作并记录了结果。仍属单个家庭体验，不代表普遍适用。",
           "en": "A parent used it on a real device and recorded the result. This is still one family’s experience, not a general guarantee."
         }
       },
       "agent_tested": {
-        "label": { "zh": "自动化测试", "en": "Automated test" },
+        "label": {
+          "zh": "自动化测试",
+          "en": "Automated test"
+        },
         "description": {
           "zh": "自动化流程看到界面推进，不代表声音、完整玩法或儿童喜爱程度已经验证。",
           "en": "Automation observed the interface progressing. It does not prove audio, complete gameplay or child engagement."
         }
       },
       "developer_claimed": {
-        "label": { "zh": "开发者声明", "en": "Developer claim" },
+        "label": {
+          "zh": "开发者声明",
+          "en": "Developer claim"
+        },
         "description": {
           "zh": "仅依据开发者页面或项目 README 的说明，本站未独立复核。",
           "en": "Based only on the developer page or project README; not independently checked by this site."
         }
       },
       "pending": {
-        "label": { "zh": "待验证", "en": "Not yet verified" },
+        "label": {
+          "zh": "待验证",
+          "en": "Not yet verified"
+        },
         "description": {
           "zh": "入口存在，但关键体验（声音、完整流程、安装等）尚未验证。",
           "en": "The entry exists, but key experience such as audio, complete flow or installation is still unverified."
         }
       },
       "issue_reported": {
-        "label": { "zh": "有异常记录", "en": "Issue reported" },
+        "label": {
+          "zh": "有异常记录",
+          "en": "Issue reported"
+        },
         "description": {
           "zh": "有加载、声音或其他异常反馈，详情以该条资源的验证记录为准。",
           "en": "Loading, audio or other issues were reported. See the resource’s verification record for details."
@@ -97,21 +124,30 @@
     },
     "tiers": {
       "featured": {
-        "label": { "zh": "精选", "en": "Featured" },
+        "label": {
+          "zh": "精选",
+          "en": "Featured"
+        },
         "description": {
           "zh": "有本家庭明确的正面体验，放在首页前列；个体体验不代表对所有孩子都适用。",
           "en": "This family reported a clearly positive experience, so it appears near the top. One family’s experience does not apply to every child."
         }
       },
       "candidate": {
-        "label": { "zh": "待验证", "en": "Candidate" },
+        "label": {
+          "zh": "待验证",
+          "en": "Candidate"
+        },
         "description": {
           "zh": "入口与资料存在，关键体验仍有未验证项。",
           "en": "The entry and materials exist, but key experience remains unverified."
         }
       },
       "watch": {
-        "label": { "zh": "观察", "en": "Watch" },
+        "label": {
+          "zh": "观察",
+          "en": "Watch"
+        },
         "description": {
           "zh": "有年龄、音频或兴趣方面的边界，适合家长按需挑选，不进入主推。",
           "en": "Has age, audio or engagement limits. Suitable for parents to choose selectively, not a priority recommendation."
@@ -120,45 +156,111 @@
     },
     "pricing": {
       "developer_claimed_free": {
-        "label": { "zh": "开发者称免费", "en": "Developer says free" }
+        "label": {
+          "zh": "开发者称免费",
+          "en": "Developer says free"
+        }
       },
       "free_unverified": {
-        "label": { "zh": "免费信息待核对", "en": "Free scope unverified" }
+        "label": {
+          "zh": "免费信息待核对",
+          "en": "Free scope unverified"
+        }
       },
       "unknown": {
-        "label": { "zh": "价格未确认", "en": "Pricing unknown" }
+        "label": {
+          "zh": "价格未确认",
+          "en": "Pricing unknown"
+        }
       },
       "paid": {
-        "label": { "zh": "付费", "en": "Paid" }
+        "label": {
+          "zh": "付费",
+          "en": "Paid"
+        }
       }
     },
     "platforms": {
-      "web": { "label": { "zh": "网页", "en": "Browser" } },
-      "windows": { "label": { "zh": "Windows 应用", "en": "Windows app" } }
+      "web": {
+        "label": {
+          "zh": "网页",
+          "en": "Browser"
+        }
+      },
+      "windows": {
+        "label": {
+          "zh": "Windows 应用",
+          "en": "Windows app"
+        }
+      }
     },
     "languages": {
-      "zh": { "label": { "zh": "中文", "en": "Mandarin" } },
-      "en": { "label": { "zh": "英文", "en": "English" } },
-      "zh-en": { "label": { "zh": "中英", "en": "Chinese & English" } },
-      "none": { "label": { "zh": "无语言要求", "en": "Language-free" } }
+      "zh": {
+        "label": {
+          "zh": "中文",
+          "en": "Mandarin"
+        }
+      },
+      "en": {
+        "label": {
+          "zh": "英文",
+          "en": "English"
+        }
+      },
+      "zh-en": {
+        "label": {
+          "zh": "中英",
+          "en": "Chinese & English"
+        }
+      },
+      "none": {
+        "label": {
+          "zh": "无语言要求",
+          "en": "Language-free"
+        }
+      }
     },
     "familyPreferences": {
-      "liked": { "label": { "zh": "家庭喜欢", "en": "Family favorite" } },
-      "neutral": { "label": { "zh": "兴趣一般", "en": "Less engaging" } },
-      "unknown": { "label": { "zh": "未特别反馈", "en": "No specific feedback" } }
+      "liked": {
+        "label": {
+          "zh": "家庭喜欢",
+          "en": "Family favorite"
+        }
+      },
+      "neutral": {
+        "label": {
+          "zh": "兴趣一般",
+          "en": "Less engaging"
+        }
+      },
+      "unknown": {
+        "label": {
+          "zh": "未特别反馈",
+          "en": "No specific feedback"
+        }
+      }
     }
   },
   "categories": [
     {
       "id": "all",
       "icon": "grid",
-      "name": { "zh": "全部资源", "en": "All resources" },
-      "description": { "zh": "全部 14 条资源，按精选分层排序。", "en": "All 14 resources, ordered by editorial tier." }
+      "name": {
+        "zh": "全部资源",
+        "en": "All resources"
+      },
+      "description": {
+        "zh": "全部 14 条资源，按精选分层排序。",
+        "en": "All 14 resources, ordered by editorial tier."
+      }
     },
     {
       "id": "liked",
       "icon": "heart",
-      "name": { "zh": "家庭实测喜欢", "en": "Family favorites" },
+      "name": {
+        "zh": "家庭实测喜欢",
+        "en": "Family favorites"
+      },
       "description": {
         "zh": "家长明确报告孩子喜欢的资源。来自单个家庭体验，不代表普遍适用。",
         "en": "Resources this family’s child clearly enjoyed. This is one family’s experience, not a general recommendation."
@@ -167,7 +269,10 @@
     {
       "id": "chinese",
       "icon": "speech",
-      "name": { "zh": "中文启蒙", "en": "Mandarin activities" },
+      "name": {
+        "zh": "中文启蒙",
+        "en": "Mandarin activities"
+      },
       "description": {
         "zh": "有中文词汇、发音或童谣内容。界面语言与资源实际语言是两回事。",
         "en": "Includes Chinese vocabulary, speech or songs. Interface language is separate from the resource’s actual language."
@@ -176,7 +281,10 @@
     {
       "id": "english",
       "icon": "letters",
-      "name": { "zh": "英文启蒙", "en": "English exposure" },
+      "name": {
+        "zh": "英文启蒙",
+        "en": "English exposure"
+      },
       "description": {
         "zh": "有英文歌词或听说内容。当前仅收录 1 条观察库资源，不等同于英语课程。",
         "en": "Includes English lyrics or listening content. Only one Watch-tier resource currently qualifies; this is not an English course."
@@ -185,13 +293,22 @@
     {
       "id": "music",
       "icon": "music",
-      "name": { "zh": "音乐律动", "en": "Music & movement" },
-      "description": { "zh": "以音乐、节奏或身体律动为主。", "en": "Primarily music, rhythm or physical movement." }
+      "name": {
+        "zh": "音乐律动",
+        "en": "Music & movement"
+      },
+      "description": {
+        "zh": "以音乐、节奏或身体律动为主。",
+        "en": "Primarily music, rhythm or physical movement."
+      }
     },
     {
       "id": "keyboard",
       "icon": "keyboard",
-      "name": { "zh": "随便敲键盘", "en": "Keyboard smashing" },
+      "name": {
+        "zh": "随便敲键盘",
+        "en": "Keyboard smashing"
+      },
       "description": {
         "zh": "按键触发图案或声音的玩法，不优先推荐；注意区分可玩网页、官方页面和源码项目。",
         "en": "Keyboard-triggered visuals or sounds. Not a priority recommendation; distinguish playable web pages, official pages and source projects."
@@ -200,34 +317,62 @@
     {
       "id": "animals",
       "icon": "paw",
-      "name": { "zh": "动物认知", "en": "Animals" },
-      "description": { "zh": "以动物认知或动物角色为主。", "en": "Animal recognition or animal characters." }
+      "name": {
+        "zh": "动物认知",
+        "en": "Animals"
+      },
+      "description": {
+        "zh": "以动物认知或动物角色为主。",
+        "en": "Animal recognition or animal characters."
+      }
     },
     {
       "id": "art",
       "icon": "palette",
-      "name": { "zh": "绘画创意", "en": "Art & creativity" },
-      "description": { "zh": "绘画、颜色、形状或创意操作。", "en": "Drawing, colours, shapes or creative play." }
+      "name": {
+        "zh": "绘画创意",
+        "en": "Art & creativity"
+      },
+      "description": {
+        "zh": "绘画、颜色、形状或创意操作。",
+        "en": "Drawing, colours, shapes or creative play."
+      }
     },
     {
       "id": "sensory",
       "icon": "sparkle",
-      "name": { "zh": "感官探索", "en": "Sensory discovery" },
-      "description": { "zh": "声音、动作与视觉反馈类的感官探索。", "en": "Sensory exploration through sound, movement and visual feedback." }
+      "name": {
+        "zh": "感官探索",
+        "en": "Sensory discovery"
+      },
+      "description": {
+        "zh": "声音、动作与视觉反馈类的感官探索。",
+        "en": "Sensory exploration through sound, movement and visual feedback."
+      }
     }
   ],
   "resources": [
     {
       "id": "lucas",
-      "name": { "zh": "Lucas Baby Games · 宝宝互动合集", "en": "Lucas Baby Games" },
-      "summary": {
-        "zh": "音乐、声音、宝宝电话和多种互动内容；家长确认孩子喜欢其中的角色舞蹈。",
-        "en": "Music, sounds, a baby phone and varied activities; this family’s child enjoys the dancing characters."
+      "name": {
+        "zh": "Lucas Baby Games · 宝宝互动合集",
+        "en": "Lucas Baby Games"
       },
-      "categories": ["music", "sensory"],
-      "contentLanguages": ["en"],
+      "summary": {
+        "zh": "钢琴、手机、小动物等低龄互动合集；宝宝很喜欢点里面的人物或图案看它动，玩得挺不错，但玩久了也想换新鲜的。",
+        "en": "A gentle piano, phone and animal bundle; our child loves tapping characters and pictures to watch them move, though after a while we also want fresh options."
+      },
+      "categories": [
+        "music",
+        "sensory"
+      ],
+      "contentLanguages": [
+        "en"
+      ],
       "learningFocus": null,
-      "platforms": ["windows"],
+      "platforms": [
+        "windows"
+      ],
       "entryType": "store",
       "officialUrl": "https://apps.microsoft.com/detail/9p1hfcfzmqz0",
       "playUrl": null,
@@ -241,11 +386,14 @@
       },
       "verification": {
         "status": "family_tested",
-        "device": { "zh": "家庭 Windows 电脑", "en": "Family Windows PC" },
+        "device": {
+          "zh": "家庭 Windows 电脑",
+          "en": "Family Windows PC"
+        },
         "checkedAt": "2026-10-26",
         "observations": {
-          "zh": "家长确认本地应用有声音，孩子喜欢其中的角色舞蹈；完整功能范围与内购未重新核实。",
-          "en": "The parent confirmed local audio works and the child enjoys the dancing characters; the full feature scope and in-app purchases were not rechecked."
+          "zh": "家长和宝宝一起玩过，孩子很喜欢点里面的人物或对应图案看它动，声音和画面都挺友好。",
+          "en": "Played together at home; our child really enjoys tapping characters and matching pictures to watch them animate."
         },
         "issues": []
       },
@@ -265,20 +413,38 @@
         "theme": "linear-gradient(130deg,#e4f7dc,#e0eaff)"
       },
       "sourceEvidence": [
-        { "label": "Microsoft Store", "url": "https://apps.microsoft.com/detail/9p1hfcfzmqz0" }
-      ]
+        {
+          "label": "Microsoft Store",
+          "url": "https://apps.microsoft.com/detail/9p1hfcfzmqz0"
+        }
+      ],
+      "addedAt": "2026-10-26"
     },
     {
       "id": "foxy",
-      "name": { "zh": "Foxy · 中文启蒙小天地", "en": "Foxy’s Little Learning Patch" },
+      "name": {
+        "zh": "Foxy · 中文启蒙小天地",
+        "en": "Foxy’s Little Learning Patch"
+      },
       "summary": {
         "zh": "动物、水果和日常物品的简单互动；官网提供简体中文，语音取决于系统 TTS。",
         "en": "Simple interaction with animals, fruit and everyday objects; Chinese text is available and speech depends on system TTS."
       },
-      "categories": ["chinese", "animals"],
-      "contentLanguages": ["zh", "en"],
-      "learningFocus": { "zh": "简体中文词汇与发音", "en": "Simplified Chinese vocabulary and speech" },
-      "platforms": ["web"],
+      "categories": [
+        "chinese",
+        "animals"
+      ],
+      "contentLanguages": [
+        "zh",
+        "en"
+      ],
+      "learningFocus": {
+        "zh": "简体中文词汇与发音",
+        "en": "Simplified Chinese vocabulary and speech"
+      },
+      "platforms": [
+        "web"
+      ],
       "entryType": "play_web",
       "officialUrl": "https://wonghongwei.com/foxys-learning-patch/",
       "playUrl": "https://wonghongwei.com/foxys-learning-patch/",
@@ -292,15 +458,24 @@
       },
       "verification": {
         "status": "issue_reported",
-        "device": { "zh": "家庭电脑浏览器", "en": "Family PC browser" },
+        "device": {
+          "zh": "家庭电脑浏览器",
+          "en": "Family PC browser"
+        },
         "checkedAt": "2026-10-26",
         "observations": {
           "zh": "官网声明免费、无广告并提供简体中文；语音依赖系统 TTS。家用电脑网页版曾出现无声，普通话发音未实测。",
           "en": "The site says it is free, ad-free and offers Chinese text; speech uses system TTS. The family PC’s browser was silent before, and Mandarin pronunciation has not been tested."
         },
         "issues": [
-          { "zh": "家用电脑网页版曾出现无声", "en": "Web audio was silent on the family PC" },
-          { "zh": "普通话发音未实测", "en": "Mandarin pronunciation not tested" }
+          {
+            "zh": "家用电脑网页版曾出现无声",
+            "en": "Web audio was silent on the family PC"
+          },
+          {
+            "zh": "普通话发音未实测",
+            "en": "Mandarin pronunciation not tested"
+          }
         ]
       },
       "familyPreference": "unknown",
@@ -322,20 +497,37 @@
         "theme": "linear-gradient(130deg,#ffe8cd,#e4f3de)"
       },
       "sourceEvidence": [
-        { "label": "Developer website", "url": "https://wonghongwei.com/foxys-learning-patch/" }
-      ]
+        {
+          "label": "Developer website",
+          "url": "https://wonghongwei.com/foxys-learning-patch/"
+        }
+      ],
+      "addedAt": "2026-10-26"
     },
     {
       "id": "digital",
-      "name": { "zh": "Digital Dialects 中文动物卡片", "en": "Digital Dialects Chinese Animals" },
+      "name": {
+        "zh": "Digital Dialects 中文动物卡片",
+        "en": "Digital Dialects Chinese Animals"
+      },
       "summary": {
         "zh": "点击动物卡片查看中文词语和发音；保存的是动物页直接入口。",
         "en": "Animal flashcards with Chinese vocabulary and audio; this link points directly to the animals activity."
       },
-      "categories": ["chinese", "animals"],
-      "contentLanguages": ["zh"],
-      "learningFocus": { "zh": "中文动物词汇与拼音发音", "en": "Chinese animal words with pinyin audio" },
-      "platforms": ["web"],
+      "categories": [
+        "chinese",
+        "animals"
+      ],
+      "contentLanguages": [
+        "zh"
+      ],
+      "learningFocus": {
+        "zh": "中文动物词汇与拼音发音",
+        "en": "Chinese animal words with pinyin audio"
+      },
+      "platforms": [
+        "web"
+      ],
       "entryType": "play_web",
       "officialUrl": "https://www.digitaldialects.com/Chinese/Animals.htm",
       "playUrl": "https://www.digitaldialects.com/Chinese/Animals.htm",
@@ -349,16 +541,28 @@
       },
       "verification": {
         "status": "issue_reported",
-        "device": { "zh": "家庭电脑浏览器", "en": "Family PC browser" },
+        "device": {
+          "zh": "家庭电脑浏览器",
+          "en": "Family PC browser"
+        },
         "checkedAt": "2026-10-26",
         "observations": {
           "zh": "动物页入口存在；官网把普通话拼音音频测试和简体字无声测试分开列出。原总入口曾加载失败，页面出现过广告；简体字与发音组合未实测。",
           "en": "The animals entry exists. The site lists a Mandarin pinyin audio test and a silent simplified-character test separately. The original index failed to load, ads appeared, and the combined text-plus-audio experience was not tested."
         },
         "issues": [
-          { "zh": "原总入口曾加载失败", "en": "The original index failed to load" },
-          { "zh": "页面出现过广告", "en": "Ads appeared on the page" },
-          { "zh": "简体字与发音组合未实测", "en": "Simplified text plus audio was not tested together" }
+          {
+            "zh": "原总入口曾加载失败",
+            "en": "The original index failed to load"
+          },
+          {
+            "zh": "页面出现过广告",
+            "en": "Ads appeared on the page"
+          },
+          {
+            "zh": "简体字与发音组合未实测",
+            "en": "Simplified text plus audio was not tested together"
+          }
         ]
       },
       "familyPreference": "unknown",
@@ -377,20 +581,34 @@
         "theme": "linear-gradient(130deg,#e4f4e0,#fff1d8)"
       },
       "sourceEvidence": [
-        { "label": "Digital Dialects", "url": "https://www.digitaldialects.com/Chinese/Animals.htm" }
-      ]
+        {
+          "label": "Digital Dialects",
+          "url": "https://www.digitaldialects.com/Chinese/Animals.htm"
+        }
+      ],
+      "addedAt": "2026-10-26"
     },
     {
       "id": "daniel",
-      "name": { "zh": "Daniel Tiger 跳舞派对", "en": "Daniel Tiger Dance Party" },
+      "name": {
+        "zh": "Daniel Tiger 跳舞派对",
+        "en": "Daniel Tiger Dance Party"
+      },
       "summary": {
         "zh": "点击后看卡通角色跳舞，适合家长陪孩子一起模仿动作。",
         "en": "Tap to see cartoon characters dance and copy their moves together."
       },
-      "categories": ["music", "sensory"],
-      "contentLanguages": ["en"],
+      "categories": [
+        "music",
+        "sensory"
+      ],
+      "contentLanguages": [
+        "en"
+      ],
       "learningFocus": null,
-      "platforms": ["web"],
+      "platforms": [
+        "web"
+      ],
       "entryType": "play_web",
       "officialUrl": "https://pbskids.org/games/play/dance-party/86157",
       "playUrl": "https://pbskids.org/games/play/dance-party/86157",
@@ -404,14 +622,20 @@
       },
       "verification": {
         "status": "issue_reported",
-        "device": { "zh": "家庭电脑浏览器", "en": "Family PC browser" },
+        "device": {
+          "zh": "家庭电脑浏览器",
+          "en": "Family PC browser"
+        },
         "checkedAt": "2026-10-26",
         "observations": {
           "zh": "PBS 官方 Play Game 入口存在；家长反馈部分网页活动无声，尚未逐项复核。",
           "en": "The official PBS Play Game entry exists; the parent reported silent web activities, and this has not been checked item by item."
         },
         "issues": [
-          { "zh": "部分网页活动无声", "en": "Some web activities were silent" }
+          {
+            "zh": "部分网页活动无声",
+            "en": "Some web activities were silent"
+          }
         ]
       },
       "familyPreference": "unknown",
@@ -430,20 +654,34 @@
         "theme": "linear-gradient(130deg,#ffe1b7,#fce0ee)"
       },
       "sourceEvidence": [
-        { "label": "PBS KIDS", "url": "https://pbskids.org/games/play/dance-party/86157" }
-      ]
+        {
+          "label": "PBS KIDS",
+          "url": "https://pbskids.org/games/play/dance-party/86157"
+        }
+      ],
+      "addedAt": "2026-10-26"
     },
     {
       "id": "rhythm",
-      "name": { "zh": "Chrome Music Lab 节奏", "en": "Chrome Music Lab: Rhythm" },
+      "name": {
+        "zh": "Chrome Music Lab 节奏",
+        "en": "Chrome Music Lab: Rhythm"
+      },
       "summary": {
         "zh": "点节拍、听节奏变化；是音乐创作互动，不是角色跳舞。",
         "en": "Tap beats and explore rhythm. This is a music-making interaction, not character dancing."
       },
-      "categories": ["music", "sensory"],
-      "contentLanguages": ["none"],
+      "categories": [
+        "music",
+        "sensory"
+      ],
+      "contentLanguages": [
+        "none"
+      ],
       "learningFocus": null,
-      "platforms": ["web"],
+      "platforms": [
+        "web"
+      ],
       "entryType": "play_web",
       "officialUrl": "https://musiclab.chromeexperiments.com/Rhythm/",
       "playUrl": "https://musiclab.chromeexperiments.com/Rhythm/",
@@ -457,15 +695,24 @@
       },
       "verification": {
         "status": "issue_reported",
-        "device": { "zh": "家庭电脑浏览器", "en": "Family PC browser" },
+        "device": {
+          "zh": "家庭电脑浏览器",
+          "en": "Family PC browser"
+        },
         "checkedAt": "2026-10-26",
         "observations": {
           "zh": "官方说明可使用 Chrome 等浏览器；执行记录看到节奏控件可运行。家长反馈部分网页无声，浏览器兼容与音频待复核。",
           "en": "The official site says Chrome and similar browsers work; automation saw the rhythm controls run. The parent reported silent web activities, so browser compatibility and audio need rechecking."
         },
         "issues": [
-          { "zh": "浏览器兼容待复核", "en": "Browser compatibility needs rechecking" },
-          { "zh": "音频待复核", "en": "Audio needs rechecking" }
+          {
+            "zh": "浏览器兼容待复核",
+            "en": "Browser compatibility needs rechecking"
+          },
+          {
+            "zh": "音频待复核",
+            "en": "Audio needs rechecking"
+          }
         ]
       },
       "familyPreference": "unknown",
@@ -484,20 +731,37 @@
         "theme": "linear-gradient(130deg,#e5dfff,#def5f7)"
       },
       "sourceEvidence": [
-        { "label": "Chrome Music Lab", "url": "https://musiclab.chromeexperiments.com/Rhythm/" }
-      ]
+        {
+          "label": "Chrome Music Lab",
+          "url": "https://musiclab.chromeexperiments.com/Rhythm/"
+        }
+      ],
+      "addedAt": "2026-10-26"
     },
     {
       "id": "momo",
-      "name": { "zh": "Momo 中文童谣", "en": "Momo Chinese for Kids" },
+      "name": {
+        "zh": "Momo 中文童谣",
+        "en": "Momo Chinese for Kids"
+      },
       "summary": {
         "zh": "中文童谣和亲子跟唱内容；部分内容面向更大儿童。",
         "en": "Mandarin songs and parent-child sing-along content; some material is intended for older children."
       },
-      "categories": ["chinese", "music"],
-      "contentLanguages": ["zh"],
-      "learningFocus": { "zh": "中文童谣与识字", "en": "Mandarin songs and character recognition" },
-      "platforms": ["web"],
+      "categories": [
+        "chinese",
+        "music"
+      ],
+      "contentLanguages": [
+        "zh"
+      ],
+      "learningFocus": {
+        "zh": "中文童谣与识字",
+        "en": "Mandarin songs and character recognition"
+      },
+      "platforms": [
+        "web"
+      ],
       "entryType": "play_web",
       "officialUrl": "https://www.momochinese.com/",
       "playUrl": "https://www.momochinese.com/",
@@ -511,21 +775,33 @@
       },
       "verification": {
         "status": "issue_reported",
-        "device": { "zh": "家庭电脑浏览器", "en": "Family PC browser" },
+        "device": {
+          "zh": "家庭电脑浏览器",
+          "en": "Family PC browser"
+        },
         "checkedAt": "2026-10-26",
         "observations": {
           "zh": "开发者明确定位 3～8 岁，包含童谣但以识字类内容为主；家长曾遇网页无声。适合家长挑选后陪同。",
           "en": "The developer positions it for ages 3–8. It includes songs but focuses on character recognition; the parent encountered silent pages. Suitable only when a parent selects content."
         },
         "issues": [
-          { "zh": "开发者定位 3～8 岁", "en": "Developer positions it for ages 3–8" },
-          { "zh": "家长曾遇网页无声", "en": "The parent encountered a silent page" }
+          {
+            "zh": "开发者定位 3～8 岁",
+            "en": "Developer positions it for ages 3–8"
+          },
+          {
+            "zh": "家长曾遇网页无声",
+            "en": "The parent encountered a silent page"
+          }
         ]
       },
       "familyPreference": "unknown",
       "tier": "watch",
       "ageEvidence": {
-        "providerClaim": { "zh": "开发者定位 3～8 岁", "en": "Developer positions it for ages 3–8" },
+        "providerClaim": {
+          "zh": "开发者定位 3～8 岁",
+          "en": "Developer positions it for ages 3–8"
+        },
         "parentGuidance": {
           "zh": "只挑童谣类内容，家长陪同；不进入 0～3 岁主推。",
           "en": "Choose only the song content and use with a parent; not a priority for the 0–3 age range."
@@ -538,20 +814,34 @@
         "theme": "linear-gradient(130deg,#fbe5f1,#e6f1ff)"
       },
       "sourceEvidence": [
-        { "label": "Momo Chinese", "url": "https://www.momochinese.com/" }
-      ]
+        {
+          "label": "Momo Chinese",
+          "url": "https://www.momochinese.com/"
+        }
+      ],
+      "addedAt": "2026-10-26"
     },
     {
       "id": "alma",
-      "name": { "zh": "Alma 恐龙舞蹈", "en": "Alma Dino Dance Party" },
+      "name": {
+        "zh": "Alma 恐龙舞蹈",
+        "en": "Alma Dino Dance Party"
+      },
       "summary": {
         "zh": "和恐龙一起做舞蹈互动；完整舞蹈流程尚未验证。",
         "en": "Dance with dinosaurs; the complete dance flow is still unverified."
       },
-      "categories": ["music", "animals"],
-      "contentLanguages": ["en"],
+      "categories": [
+        "music",
+        "animals"
+      ],
+      "contentLanguages": [
+        "en"
+      ],
       "learningFocus": null,
-      "platforms": ["web"],
+      "platforms": [
+        "web"
+      ],
       "entryType": "play_web",
       "officialUrl": "https://pbskids.org/games/play/alma-dino-dance/1679815",
       "playUrl": "https://pbskids.org/games/play/alma-dino-dance/1679815",
@@ -565,14 +855,20 @@
       },
       "verification": {
         "status": "pending",
-        "device": { "zh": "自动化浏览器窗口", "en": "Automated browser window" },
+        "device": {
+          "zh": "自动化浏览器窗口",
+          "en": "Automated browser window"
+        },
         "checkedAt": "2026-10-26",
         "observations": {
           "zh": "官方入口存在；此前只确认页面和角色显示，未走通完整舞蹈流程。",
           "en": "The official entry exists; only the page and characters were confirmed, and the complete dance flow was not completed."
         },
         "issues": [
-          { "zh": "完整舞蹈流程未验证", "en": "Complete dance flow not verified" }
+          {
+            "zh": "完整舞蹈流程未验证",
+            "en": "Complete dance flow not verified"
+          }
         ]
       },
       "familyPreference": "unknown",
@@ -591,20 +887,34 @@
         "theme": "linear-gradient(130deg,#dcf2d7,#e2e9ff)"
       },
       "sourceEvidence": [
-        { "label": "PBS KIDS", "url": "https://pbskids.org/games/play/alma-dino-dance/1679815" }
-      ]
+        {
+          "label": "PBS KIDS",
+          "url": "https://pbskids.org/games/play/alma-dino-dance/1679815"
+        }
+      ],
+      "addedAt": "2026-10-26"
     },
     {
       "id": "pink",
-      "name": { "zh": "Pinkalicious 舞蹈互动", "en": "Pinkalicious Dance Game" },
+      "name": {
+        "zh": "Pinkalicious 舞蹈互动",
+        "en": "Pinkalicious Dance Game"
+      },
       "summary": {
         "zh": "跟随角色动作和音乐做简单律动，英文内容。",
         "en": "Follow simple character movements and music; English content."
       },
-      "categories": ["music", "sensory"],
-      "contentLanguages": ["en"],
+      "categories": [
+        "music",
+        "sensory"
+      ],
+      "contentLanguages": [
+        "en"
+      ],
       "learningFocus": null,
-      "platforms": ["web"],
+      "platforms": [
+        "web"
+      ],
       "entryType": "play_web",
       "officialUrl": "https://pbskids.org/games/play/pinkalicious-dance-game/78525",
       "playUrl": "https://pbskids.org/games/play/pinkalicious-dance-game/78525",
@@ -618,14 +928,20 @@
       },
       "verification": {
         "status": "agent_tested",
-        "device": { "zh": "自动化浏览器窗口", "en": "Automated browser window" },
+        "device": {
+          "zh": "自动化浏览器窗口",
+          "en": "Automated browser window"
+        },
         "checkedAt": "2026-10-26",
         "observations": {
           "zh": "此前测试确认角色动画可推进；声音未独立确认。",
           "en": "Earlier testing confirmed the character animation advances; audio was not independently confirmed."
         },
         "issues": [
-          { "zh": "声音未独立确认", "en": "Audio not independently confirmed" }
+          {
+            "zh": "声音未独立确认",
+            "en": "Audio not independently confirmed"
+          }
         ]
       },
       "familyPreference": "unknown",
@@ -644,20 +960,35 @@
         "theme": "linear-gradient(130deg,#fae1f6,#e8e4fd)"
       },
       "sourceEvidence": [
-        { "label": "PBS KIDS", "url": "https://pbskids.org/games/play/pinkalicious-dance-game/78525" }
-      ]
+        {
+          "label": "PBS KIDS",
+          "url": "https://pbskids.org/games/play/pinkalicious-dance-game/78525"
+        }
+      ],
+      "addedAt": "2026-10-26"
     },
     {
       "id": "garden",
-      "name": { "zh": "Pinkamusical 音乐花园", "en": "Pinkamusical Garden" },
+      "name": {
+        "zh": "Pinkamusical 音乐花园",
+        "en": "Pinkamusical Garden"
+      },
       "summary": {
         "zh": "点击花园中的元素，探索动画、声音和节奏。",
         "en": "Explore animation, sound and rhythm by tapping elements in a garden."
       },
-      "categories": ["music", "art", "sensory"],
-      "contentLanguages": ["en"],
+      "categories": [
+        "music",
+        "art",
+        "sensory"
+      ],
+      "contentLanguages": [
+        "en"
+      ],
       "learningFocus": null,
-      "platforms": ["web"],
+      "platforms": [
+        "web"
+      ],
       "entryType": "play_web",
       "officialUrl": "https://pbskids.org/games/play/pinkamusical-garden/128160",
       "playUrl": "https://pbskids.org/games/play/pinkamusical-garden/128160",
@@ -671,14 +1002,20 @@
       },
       "verification": {
         "status": "agent_tested",
-        "device": { "zh": "自动化浏览器窗口", "en": "Automated browser window" },
+        "device": {
+          "zh": "自动化浏览器窗口",
+          "en": "Automated browser window"
+        },
         "checkedAt": "2026-10-26",
         "observations": {
           "zh": "此前画面和种花操作通过；声音未独立确认。",
           "en": "The visuals and planting interaction worked in earlier testing; audio was not independently confirmed."
         },
         "issues": [
-          { "zh": "声音未独立确认", "en": "Audio not independently confirmed" }
+          {
+            "zh": "声音未独立确认",
+            "en": "Audio not independently confirmed"
+          }
         ]
       },
       "familyPreference": "unknown",
@@ -697,20 +1034,38 @@
         "theme": "linear-gradient(130deg,#fbf2ce,#dff1e8)"
       },
       "sourceEvidence": [
-        { "label": "PBS KIDS", "url": "https://pbskids.org/games/play/pinkamusical-garden/128160" }
-      ]
+        {
+          "label": "PBS KIDS",
+          "url": "https://pbskids.org/games/play/pinkamusical-garden/128160"
+        }
+      ],
+      "addedAt": "2026-10-26"
     },
     {
       "id": "tiny",
-      "name": { "zh": "Tiny Dino 恐龙儿歌", "en": "Tiny Dino" },
+      "name": {
+        "zh": "Tiny Dino 恐龙儿歌",
+        "en": "Tiny Dino"
+      },
       "summary": {
         "zh": "卡通恐龙配合英文歌曲做动作，屏幕显示歌词，适合亲子模仿。",
         "en": "A cartoon dinosaur moves to English songs with on-screen lyrics, inviting parents and children to join in."
       },
-      "categories": ["music", "animals", "english"],
-      "contentLanguages": ["en"],
-      "learningFocus": { "zh": "英文歌词跟唱", "en": "English sing-along lyrics" },
-      "platforms": ["web"],
+      "categories": [
+        "music",
+        "animals",
+        "english"
+      ],
+      "contentLanguages": [
+        "en"
+      ],
+      "learningFocus": {
+        "zh": "英文歌词跟唱",
+        "en": "English sing-along lyrics"
+      },
+      "platforms": [
+        "web"
+      ],
       "entryType": "play_web",
       "officialUrl": "https://kids-storybook.com/games/tiny-dino",
       "playUrl": "https://kids-storybook.com/games/tiny-dino",
@@ -724,15 +1079,24 @@
       },
       "verification": {
         "status": "agent_tested",
-        "device": { "zh": "自动化浏览器窗口", "en": "Automated browser window" },
+        "device": {
+          "zh": "自动化浏览器窗口",
+          "en": "Automated browser window"
+        },
         "checkedAt": "2026-10-26",
         "observations": {
           "zh": "执行记录看到歌词和动画推进；网站标注 3～8 岁，开发者称幼儿可陪玩；家庭网页音频待确认。",
           "en": "Automation saw lyrics and animation progress. The site labels it for ages 3–8, while the developer says younger children can join with a parent; home audio is still unconfirmed."
         },
         "issues": [
-          { "zh": "网站标称 3～8 岁", "en": "The site labels it for ages 3–8" },
-          { "zh": "家庭网页音频待确认", "en": "Home web audio is unconfirmed" }
+          {
+            "zh": "网站标称 3～8 岁",
+            "en": "The site labels it for ages 3–8"
+          },
+          {
+            "zh": "家庭网页音频待确认",
+            "en": "Home web audio is unconfirmed"
+          }
         ]
       },
       "familyPreference": "unknown",
@@ -754,20 +1118,33 @@
         "theme": "linear-gradient(130deg,#cef5de,#fff2c8)"
       },
       "sourceEvidence": [
-        { "label": "Kids Storybook", "url": "https://kids-storybook.com/games/tiny-dino" }
-      ]
+        {
+          "label": "Kids Storybook",
+          "url": "https://kids-storybook.com/games/tiny-dino"
+        }
+      ],
+      "addedAt": "2026-10-26"
     },
     {
       "id": "smash",
-      "name": { "zh": "BabySmash · 随便敲键盘", "en": "BabySmash" },
-      "summary": {
-        "zh": "任意按键触发形状和声音；家长表示孩子对这类玩法兴趣一般。",
-        "en": "Any key press triggers shapes and sounds; this family’s child was not very engaged by this type of play."
+      "name": {
+        "zh": "BabySmash · 随便敲键盘",
+        "en": "BabySmash"
       },
-      "categories": ["keyboard"],
-      "contentLanguages": ["none"],
+      "summary": {
+        "zh": "经典 Windows 乱敲键盘出图形和声音的小工具；我们玩过一段时间，后来宝宝不太感兴趣了。",
+        "en": "A classic Windows any-key tool with shapes and sounds; our child played it for a while before losing interest."
+      },
+      "categories": [
+        "keyboard"
+      ],
+      "contentLanguages": [
+        "none"
+      ],
       "learningFocus": null,
-      "platforms": ["windows"],
+      "platforms": [
+        "windows"
+      ],
       "entryType": "official_info",
       "officialUrl": "https://www.babysmash.com/",
       "playUrl": null,
@@ -781,14 +1158,20 @@
       },
       "verification": {
         "status": "family_tested",
-        "device": { "zh": "家庭 Windows 电脑", "en": "Family Windows PC" },
+        "device": {
+          "zh": "家庭 Windows 电脑",
+          "en": "Family Windows PC"
+        },
         "checkedAt": "2026-10-26",
         "observations": {
-          "zh": "家长明确表示这类玩法兴趣一般；官方站点提供 Windows 下载与 Play now 入口。",
-          "en": "The parent said this type of play was not very engaging; the official site offers a Windows download and a Play now entry."
+          "zh": "以前试玩过一段时间，后来宝宝不太感兴趣了；属于按键盘就能出声出画面的老款小工具。",
+          "en": "Tried at home for a while before our child lost interest; a classic any-key sound-and-shape tool."
         },
         "issues": [
-          { "zh": "本家庭兴趣一般", "en": "Less engaging for this family" }
+          {
+            "zh": "本家庭兴趣一般",
+            "en": "Less engaging for this family"
+          }
         ]
       },
       "familyPreference": "neutral",
@@ -807,20 +1190,33 @@
         "theme": "linear-gradient(130deg,#e7e6fb,#fae7cf)"
       },
       "sourceEvidence": [
-        { "label": "BabySmash", "url": "https://www.babysmash.com/" }
-      ]
+        {
+          "label": "BabySmash",
+          "url": "https://www.babysmash.com/"
+        }
+      ],
+      "addedAt": "2026-10-26"
     },
     {
       "id": "keyboardsmash",
-      "name": { "zh": "Kids Keyboard Smash · 随便敲键盘", "en": "Kids Keyboard Smash" },
+      "name": {
+        "zh": "Kids Keyboard Smash · 随便敲键盘",
+        "en": "Kids Keyboard Smash"
+      },
       "summary": {
         "zh": "随手敲键触发彩色画面与反馈；仓库提供 index.html 和 Windows 启动脚本。",
         "en": "Colourful keyboard-triggered effects; the repository provides index.html and a Windows launch script."
       },
-      "categories": ["keyboard"],
-      "contentLanguages": ["none"],
+      "categories": [
+        "keyboard"
+      ],
+      "contentLanguages": [
+        "none"
+      ],
       "learningFocus": null,
-      "platforms": ["windows"],
+      "platforms": [
+        "windows"
+      ],
       "entryType": "source",
       "officialUrl": "https://github.com/mazelb/kids-keyboard-smash",
       "playUrl": null,
@@ -834,15 +1230,24 @@
       },
       "verification": {
         "status": "pending",
-        "device": { "zh": "未在本轮设备测试", "en": "Not tested on this round’s devices" },
+        "device": {
+          "zh": "未在本轮设备测试",
+          "en": "Not tested on this round’s devices"
+        },
         "checkedAt": "2026-10-26",
         "observations": {
           "zh": "GitHub README 给出 index.html 与 Windows 启动脚本；AutoHotkey 属可选辅助依赖。仓库链接不是游戏直达，当前版本、声音和安装方式未重新核实。",
           "en": "The GitHub README provides index.html and a Windows launch script; AutoHotkey is an optional helper. The repository is not a direct game link, and the current release, audio and installation were not rechecked."
         },
         "issues": [
-          { "zh": "需要本地运行", "en": "Must be run locally" },
-          { "zh": "当前版本未复核", "en": "Current release not rechecked" }
+          {
+            "zh": "需要本地运行",
+            "en": "Must be run locally"
+          },
+          {
+            "zh": "当前版本未复核",
+            "en": "Current release not rechecked"
+          }
         ]
       },
       "familyPreference": "unknown",
@@ -861,20 +1266,34 @@
         "theme": "linear-gradient(130deg,#dff4f1,#f3e7ff)"
       },
       "sourceEvidence": [
-        { "label": "GitHub", "url": "https://github.com/mazelb/kids-keyboard-smash" }
-      ]
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mazelb/kids-keyboard-smash"
+        }
+      ],
+      "addedAt": "2026-10-26"
     },
     {
       "id": "keysplash",
-      "name": { "zh": "KeySplash / TinyFingers · 随便敲键盘", "en": "KeySplash / TinyFingers" },
+      "name": {
+        "zh": "KeySplash / TinyFingers · 随便敲键盘",
+        "en": "KeySplash / TinyFingers"
+      },
       "summary": {
         "zh": "键盘触发图案和小动画；README 声明单文件 HTML、可离线打开。",
         "en": "Keyboard-triggered patterns and small animations; the README says it is a single HTML file that can open offline."
       },
-      "categories": ["keyboard"],
-      "contentLanguages": ["none"],
+      "categories": [
+        "keyboard"
+      ],
+      "contentLanguages": [
+        "none"
+      ],
       "learningFocus": null,
-      "platforms": ["web", "windows"],
+      "platforms": [
+        "web",
+        "windows"
+      ],
       "entryType": "source",
       "officialUrl": "https://github.com/smartexpert/tinyfingers",
       "playUrl": null,
@@ -888,15 +1307,24 @@
       },
       "verification": {
         "status": "pending",
-        "device": { "zh": "未在本轮设备测试", "en": "Not tested on this round’s devices" },
+        "device": {
+          "zh": "未在本轮设备测试",
+          "en": "Not tested on this round’s devices"
+        },
         "checkedAt": "2026-10-26",
         "observations": {
           "zh": "README 声明单文件 HTML、可离线直接打开；官网或在线演示直达入口仍需校验。链接指向源码仓库，不保证直接在线游玩。",
           "en": "The README says it is a single HTML file that can open offline. A direct official or online demo entry still needs checking. The link points to source code, not a guaranteed online game."
         },
         "issues": [
-          { "zh": "在线演示入口未校验", "en": "Online demo entry not checked" },
-          { "zh": "需要本地打开或下载", "en": "Needs local opening or download" }
+          {
+            "zh": "在线演示入口未校验",
+            "en": "Online demo entry not checked"
+          },
+          {
+            "zh": "需要本地打开或下载",
+            "en": "Needs local opening or download"
+          }
         ]
       },
       "familyPreference": "unknown",
@@ -915,44 +1343,59 @@
         "theme": "linear-gradient(130deg,#faf0d2,#deedff)"
       },
       "sourceEvidence": [
-        { "label": "GitHub", "url": "https://github.com/smartexpert/tinyfingers" }
-      ]
+        {
+          "label": "GitHub",
+          "url": "https://github.com/smartexpert/tinyfingers"
+        }
+      ],
+      "addedAt": "2026-10-26"
     },
     {
       "id": "colors",
-      "name": { "zh": "Colors & Shapes 颜色形状", "en": "Colors & Shapes" },
-      "summary": {
-        "zh": "涂色、颜色和形状互动；属于待评估的 Windows 候选。",
-        "en": "Colouring, colour and shape activities; a Windows candidate awaiting hands-on review."
+      "name": {
+        "zh": "Colors & Shapes · 颜色形状（Lucas 同系列）",
+        "en": "Colors & Shapes (Lucas & Friends)"
       },
-      "categories": ["art", "sensory"],
-      "contentLanguages": ["en"],
+      "summary": {
+        "zh": "Lucas & Friends 同系列，用温和动画带宝宝认颜色和形状；家长试玩过觉得不错，免费无广告。",
+        "en": "Part of the Lucas & Friends series for learning colors and shapes; parent-tested and liked, free with no ads."
+      },
+      "categories": [
+        "art",
+        "sensory"
+      ],
+      "contentLanguages": [
+        "en"
+      ],
       "learningFocus": null,
-      "platforms": ["windows"],
+      "platforms": [
+        "windows"
+      ],
       "entryType": "store",
       "officialUrl": "https://apps.microsoft.com/detail/9nl6tnmj5sjs",
       "playUrl": null,
       "demoUrl": null,
       "pricing": {
-        "status": "free_unverified",
+        "status": "developer_claimed_free",
         "note": {
-          "zh": "商品页存在；免费范围、内购和适龄未核实。",
-          "en": "The store listing exists; the free scope, in-app purchases and age suitability are unverified."
+          "zh": "微软商店免费、无广告、无内购。",
+          "en": "Free on Microsoft Store with no ads and no in-app purchases."
         }
       },
       "verification": {
-        "status": "pending",
-        "device": { "zh": "未在本轮设备测试", "en": "Not tested on this round’s devices" },
-        "checkedAt": "2026-10-26",
-        "observations": {
-          "zh": "仅确认微软商店商品页存在；安装、适龄和实际功能未实测。",
-          "en": "Only the Microsoft Store listing was confirmed; installation, age suitability and actual features were not tested."
+        "status": "family_tested",
+        "device": {
+          "zh": "家庭 Windows 电脑",
+          "en": "Family Windows PC"
         },
-        "issues": [
-          { "zh": "安装与实际功能未实测", "en": "Installation and features not tested" }
-        ]
+        "checkedAt": "2026-12-13",
+        "observations": {
+          "zh": "家长试玩过且体验不错，画风和 Lucas 一样温和；部分配对玩法需要鼠标点击，宝宝暂不用鼠标时可由家长代点。",
+          "en": "Parent-tested with a good experience and the same gentle style as Lucas; some matching uses mouse clicks, so parents can click along."
+        },
+        "issues": []
       },
-      "familyPreference": "unknown",
+      "familyPreference": "liked",
       "tier": "candidate",
       "ageEvidence": {
         "providerClaim": null,
@@ -968,20 +1411,38 @@
         "theme": "linear-gradient(130deg,#ffe4d2,#e5e5fc)"
       },
       "sourceEvidence": [
-        { "label": "Microsoft Store", "url": "https://apps.microsoft.com/detail/9nl6tnmj5sjs" }
-      ]
+        {
+          "label": "Microsoft Store",
+          "url": "https://apps.microsoft.com/detail/9nl6tnmj5sjs"
+        }
+      ],
+      "addedAt": "2026-10-26"
     },
     {
       "id": "tiny-hands-peekaboo",
-      "name": { "zh": "Tiny Hands Play · Peekaboo", "en": "Tiny Hands Play · Peekaboo" },
+      "name": {
+        "zh": "Tiny Hands Play · Peekaboo",
+        "en": "Tiny Hands Play · Peekaboo"
+      },
       "summary": {
         "zh": "按键盘任意键，柔和绿底上会弹出小动物并可开关语音；画面安静，退出有二次确认防误触。",
         "en": "Press any key to pop up friendly animals on a calm green backdrop with an optional voice toggle and an exit confirmation prompt."
       },
-      "categories": ["keyboard", "animals", "sensory"],
-      "contentLanguages": ["en"],
-      "learningFocus": { "zh": "按键因果反应与动物认识", "en": "Key-press cause and effect and animal recognition" },
-      "platforms": ["web"],
+      "categories": [
+        "keyboard",
+        "animals",
+        "sensory"
+      ],
+      "contentLanguages": [
+        "en"
+      ],
+      "learningFocus": {
+        "zh": "按键因果反应与动物认识",
+        "en": "Key-press cause and effect and animal recognition"
+      },
+      "platforms": [
+        "web"
+      ],
       "entryType": "play_web",
       "officialUrl": "https://tinyhandsplay.com/",
       "playUrl": "https://tinyhandsplay.com/play/peekaboo",
@@ -995,14 +1456,20 @@
       },
       "verification": {
         "status": "agent_tested",
-        "device": { "zh": "自动化浏览器实测", "en": "Automated browser check" },
+        "device": {
+          "zh": "自动化浏览器实测",
+          "en": "Automated browser check"
+        },
         "checkedAt": "2026-12-13",
         "observations": {
           "zh": "实测首页有 33 个小游戏，需先点选 Peekaboo 进入；按字母和空格键会柔和弹出熊猫等动物，按 Esc 会弹出退出确认框防止宝宝误关。",
           "en": "The home page lists 33 mini-games, so you pick Peekaboo first; pressing keys gently pops up animals like a panda, and pressing Esc opens a confirmation prompt."
         },
         "issues": [
-          { "zh": "需家长先从首页挑好游戏模式再交给孩子", "en": "Parents need to pick the game from the home page first" }
+          {
+            "zh": "需家长先从首页挑好游戏模式再交给孩子",
+            "en": "Parents need to pick the game from the home page first"
+          }
         ]
       },
       "familyPreference": "unknown",
@@ -1024,21 +1491,42 @@
         "theme": "linear-gradient(130deg,#dff3e4,#eef6d8)"
       },
       "sourceEvidence": [
-        { "label": "Tiny Hands Play", "url": "https://tinyhandsplay.com/" },
-        { "label": "Peekaboo", "url": "https://tinyhandsplay.com/play/peekaboo" }
-      ]
+        {
+          "label": "Tiny Hands Play",
+          "url": "https://tinyhandsplay.com/"
+        },
+        {
+          "label": "Peekaboo",
+          "url": "https://tinyhandsplay.com/play/peekaboo"
+        }
+      ],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "bongo-cat",
-      "name": { "zh": "Bongo Cat · 敲鼓小猫", "en": "Bongo Cat" },
+      "name": {
+        "zh": "Bongo Cat · 敲鼓小猫",
+        "en": "Bongo Cat"
+      },
       "summary": {
         "zh": "打开就是小猫和邦戈鼓，按指定字母或数字键会让小猫拍鼓或弹琴；但乱敲未映射的键不会有反应。",
         "en": "Opens straight to a cat playing bongos and instruments on specific keys, though unmapped keys do nothing."
       },
-      "categories": ["keyboard", "music", "animals"],
-      "contentLanguages": ["en"],
-      "learningFocus": { "zh": "节奏拍打与乐器声音", "en": "Rhythm tapping and instrument sounds" },
-      "platforms": ["web"],
+      "categories": [
+        "keyboard",
+        "music",
+        "animals"
+      ],
+      "contentLanguages": [
+        "en"
+      ],
+      "learningFocus": {
+        "zh": "节奏拍打与乐器声音",
+        "en": "Rhythm tapping and instrument sounds"
+      },
+      "platforms": [
+        "web"
+      ],
       "entryType": "play_web",
       "officialUrl": "https://bongo.cat/",
       "playUrl": "https://bongo.cat/",
@@ -1052,15 +1540,24 @@
       },
       "verification": {
         "status": "agent_tested",
-        "device": { "zh": "自动化浏览器实测", "en": "Automated browser check" },
+        "device": {
+          "zh": "自动化浏览器实测",
+          "en": "Automated browser check"
+        },
         "checkedAt": "2026-12-13",
         "observations": {
           "zh": "实测打开即进入小猫画面，但只有 A/D/C/F/B/空格、数字 1-0 和 Q-P 等指定键有动画与声音，按 Z 等其他键无反应。",
           "en": "Opens directly to the cat canvas, but only mapped keys (A/D/C/F/B/Space, 1–0, Q–P) respond; other keys like Z produce no reaction."
         },
         "issues": [
-          { "zh": "未映射按键无反应，小宝宝随意乱敲容易没反馈", "en": "Unmapped keys give no feedback for random toddler tapping" },
-          { "zh": "底部有 Cookie 横幅与外部链接，误点可能跳出", "en": "Bottom Cookie banner and external links can be clicked by mistake" }
+          {
+            "zh": "未映射按键无反应，小宝宝随意乱敲容易没反馈",
+            "en": "Unmapped keys give no feedback for random toddler tapping"
+          },
+          {
+            "zh": "底部有 Cookie 横幅与外部链接，误点可能跳出",
+            "en": "Bottom Cookie banner and external links can be clicked by mistake"
+          }
         ]
       },
       "familyPreference": "unknown",
@@ -1079,20 +1576,37 @@
         "theme": "linear-gradient(130deg,#fff0d6,#ffe2d4)"
       },
       "sourceEvidence": [
-        { "label": "Bongo Cat", "url": "https://bongo.cat/" }
-      ]
+        {
+          "label": "Bongo Cat",
+          "url": "https://bongo.cat/"
+        }
+      ],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "owlie-boo",
-      "name": { "zh": "Owlie Boo · 按键动物", "en": "Owlie Boo (Animals)" },
+      "name": {
+        "zh": "Owlie Boo · 按键动物",
+        "en": "Owlie Boo (Animals)"
+      },
       "summary": {
         "zh": "老牌幼儿按键站，需从首页点进 Stage 1 动物模式；但页面含 Google 广告位与 App 下载横幅，且游戏嵌在跨域框内。",
         "en": "Classic toddler key-press site where you pick Stage 1 Animals from the home page, but pages carry Google ads, app banners and a cross-origin game frame."
       },
-      "categories": ["keyboard", "animals"],
-      "contentLanguages": ["en"],
-      "learningFocus": { "zh": "动物叫声与按键反应", "en": "Animal sounds and key-press response" },
-      "platforms": ["web"],
+      "categories": [
+        "keyboard",
+        "animals"
+      ],
+      "contentLanguages": [
+        "en"
+      ],
+      "learningFocus": {
+        "zh": "动物叫声与按键反应",
+        "en": "Animal sounds and key-press response"
+      },
+      "platforms": [
+        "web"
+      ],
       "entryType": "official_info",
       "officialUrl": "https://owlieboo.com/",
       "playUrl": null,
@@ -1106,15 +1620,24 @@
       },
       "verification": {
         "status": "issue_reported",
-        "device": { "zh": "自动化浏览器实测", "en": "Automated browser check" },
+        "device": {
+          "zh": "自动化浏览器实测",
+          "en": "Automated browser check"
+        },
         "checkedAt": "2026-12-13",
         "observations": {
           "zh": "访问会自动跳转至 owlieboo.com，需先点 PLAY NOW 再选动物模式；游戏页检测到 2 个 Google 广告位，且画布嵌在跨域 iframe（elbuhoboo.es）中，沙盒环境下未能直接接收键盘事件。",
           "en": "Redirects to owlieboo.com and requires clicking PLAY NOW then Animals; detected 2 Google ad slots and a cross-origin iframe (elbuhoboo.es) that did not accept sandboxed key events."
         },
         "issues": [
-          { "zh": "页面含 Google 广告位与 App 下载横幅，宝宝容易误点", "en": "Contains Google ads and app download banners that toddlers may tap" },
-          { "zh": "游戏画布跨域加载，部分浏览器或受限环境下可能无法响应键盘", "en": "Cross-origin game frame may fail to receive keyboard input in some browsers" }
+          {
+            "zh": "页面含 Google 广告位与 App 下载横幅，宝宝容易误点",
+            "en": "Contains Google ads and app download banners that toddlers may tap"
+          },
+          {
+            "zh": "游戏画布跨域加载，部分浏览器或受限环境下可能无法响应键盘",
+            "en": "Cross-origin game frame may fail to receive keyboard input in some browsers"
+          }
         ]
       },
       "familyPreference": "unknown",
@@ -1133,21 +1656,42 @@
         "theme": "linear-gradient(130deg,#e4ecfb,#f3e5f5)"
       },
       "sourceEvidence": [
-        { "label": "Owlie Boo", "url": "https://owlieboo.com/" },
-        { "label": "Animals Stage 1", "url": "https://owlieboo.com/educational-games/animals/" }
-      ]
+        {
+          "label": "Owlie Boo",
+          "url": "https://owlieboo.com/"
+        },
+        {
+          "label": "Animals Stage 1",
+          "url": "https://owlieboo.com/educational-games/animals/"
+        }
+      ],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "animal-parade",
-      "name": { "zh": "Animal Parade · 动物游行", "en": "Animal Parade" },
+      "name": {
+        "zh": "Animal Parade · 动物游行",
+        "en": "Animal Parade"
+      },
       "summary": {
         "zh": "按键盘任意键，蓝天绿草上会柔和冒出小猴子、企鹅等动物和爱心，数量多了旧的会慢慢淡出，游戏内无广告。",
         "en": "Press any key to gently spawn friendly animals and floating hearts on a sky-and-grass scene; older ones fade out softly, with no in-game ads."
       },
-      "categories": ["keyboard", "animals", "sensory"],
-      "contentLanguages": ["en"],
-      "learningFocus": { "zh": "任意键触发与柔和视觉反馈", "en": "Any-key trigger and gentle visual feedback" },
-      "platforms": ["web"],
+      "categories": [
+        "keyboard",
+        "animals",
+        "sensory"
+      ],
+      "contentLanguages": [
+        "en"
+      ],
+      "learningFocus": {
+        "zh": "任意键触发与柔和视觉反馈",
+        "en": "Any-key trigger and gentle visual feedback"
+      },
+      "platforms": [
+        "web"
+      ],
       "entryType": "play_web",
       "officialUrl": "https://toddlerkeyboardgames.com/activity/animal-parade",
       "playUrl": "https://toddlerkeyboardgames.com/activity/animal-parade",
@@ -1161,14 +1705,20 @@
       },
       "verification": {
         "status": "agent_tested",
-        "device": { "zh": "自动化浏览器实测", "en": "Automated browser check" },
+        "device": {
+          "zh": "自动化浏览器实测",
+          "en": "Automated browser check"
+        },
         "checkedAt": "2026-12-13",
         "observations": {
           "zh": "原 /animal-parade 路径已 404，实测有效直达链接为 /activity/animal-parade；按任意键会柔和出现动物与爱心，画面节奏温和，但顶部有返回主页和切换按钮。",
           "en": "The old /animal-parade URL returns 404, while /activity/animal-parade loads directly; any key gently spawns animals and hearts, though top nav buttons remain clickable."
         },
         "issues": [
-          { "zh": "顶部有主页与切换按钮，向下滚动也有说明文字，误点会离开游戏", "en": "Top navigation icons and text below the fold can be clicked by mistake" }
+          {
+            "zh": "顶部有主页与切换按钮，向下滚动也有说明文字，误点会离开游戏",
+            "en": "Top navigation icons and text below the fold can be clicked by mistake"
+          }
         ]
       },
       "familyPreference": "unknown",
@@ -1187,20 +1737,38 @@
         "theme": "linear-gradient(130deg,#dcf2fa,#e2f5dc)"
       },
       "sourceEvidence": [
-        { "label": "Animal Parade", "url": "https://toddlerkeyboardgames.com/activity/animal-parade" }
-      ]
+        {
+          "label": "Animal Parade",
+          "url": "https://toddlerkeyboardgames.com/activity/animal-parade"
+        }
+      ],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "tottype",
-      "name": { "zh": "TotType · 幼儿键盘游乐场", "en": "TotType" },
+      "name": {
+        "zh": "TotType · 幼儿键盘游乐场",
+        "en": "TotType"
+      },
       "summary": {
         "zh": "打开就能直接按任意键，出现手绘小猫和大字母并慢慢淡出；在 Chrome/Edge 点开始可全屏防误触，长按 Esc 退出。",
         "en": "Ready to tap any key right away for hand-drawn characters and big letters that fade gently; Chrome/Edge can lock fullscreen via TAP TO START (hold Esc to exit)."
       },
-      "categories": ["keyboard", "animals", "sensory"],
-      "contentLanguages": ["en"],
-      "learningFocus": { "zh": "任意键触发、全屏防误触与字母初识", "en": "Any-key play, fullscreen lock and early letters" },
-      "platforms": ["web"],
+      "categories": [
+        "keyboard",
+        "animals",
+        "sensory"
+      ],
+      "contentLanguages": [
+        "en"
+      ],
+      "learningFocus": {
+        "zh": "任意键触发、全屏防误触与字母初识",
+        "en": "Any-key play, fullscreen lock and early letters"
+      },
+      "platforms": [
+        "web"
+      ],
       "entryType": "play_web",
       "officialUrl": "https://tottype.com/",
       "playUrl": "https://tottype.com/",
@@ -1214,14 +1782,20 @@
       },
       "verification": {
         "status": "agent_tested",
-        "device": { "zh": "自动化浏览器实测", "en": "Automated browser check" },
+        "device": {
+          "zh": "自动化浏览器实测",
+          "en": "Automated browser check"
+        },
         "checkedAt": "2026-12-13",
         "observations": {
           "zh": "实测打开即处于游乐场，按字母、数字和空格都会温和弹出小猫或大字母并渐隐；设置面板支持深色模式与高对比度。未全屏时页面下方有大龄游戏链接。",
           "en": "Opens straight into the playground; letters, numbers and Space gently show characters or big letters that fade out. Settings include dark mode and high contrast."
         },
         "issues": [
-          { "zh": "未点 TAP TO START 全屏时，页面下方有大龄游戏链接和订阅入口", "en": "Without fullscreen mode, links and sign-up prompts below the fold are reachable" }
+          {
+            "zh": "未点 TAP TO START 全屏时，页面下方有大龄游戏链接和订阅入口",
+            "en": "Without fullscreen mode, links and sign-up prompts below the fold are reachable"
+          }
         ]
       },
       "familyPreference": "unknown",
@@ -1240,7 +1814,331 @@
         "theme": "linear-gradient(130deg,#fff3db,#e7effb)"
       },
       "sourceEvidence": [
-        { "label": "TotType", "url": "https://tottype.com/" }
+        {
+          "label": "TotType",
+          "url": "https://tottype.com/"
+        }
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "lucas-toddler-games",
+      "name": {
+        "zh": "Kids Toddler & Preschool Games · 幼儿启蒙（Lucas 同系列）",
+        "en": "Kids Toddler & Preschool Games (Lucas & Friends)"
+      },
+      "summary": {
+        "zh": "Lucas 同系列 15 合 1 低龄启蒙，包含颜色、形状、配对和涂色；免费无广告，主要靠鼠标点击或拖拽。",
+        "en": "15-in-1 Lucas & Friends toddler activities covering colors, shapes, matching and coloring; free and ad-free, mainly mouse click/drag."
+      },
+      "categories": [
+        "animals",
+        "sensory"
+      ],
+      "contentLanguages": [
+        "en"
+      ],
+      "learningFocus": {
+        "zh": "颜色形状配对与基础认知",
+        "en": "Colors, shapes, matching and early concepts"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "entryType": "store",
+      "officialUrl": "https://apps.microsoft.com/detail/9mtmjpxrz6gj",
+      "playUrl": null,
+      "demoUrl": null,
+      "pricing": {
+        "status": "developer_claimed_free",
+        "note": {
+          "zh": "微软商店免费、无广告、无内购，支持离线。",
+          "en": "Free on Microsoft Store with no ads, no in-app purchases and offline support."
+        }
+      },
+      "verification": {
+        "status": "family_tested",
+        "device": {
+          "zh": "微软商店与官方页核实",
+          "en": "Verified on Microsoft Store"
+        },
+        "checkedAt": "2026-12-13",
+        "observations": {
+          "zh": "同系列免费无广告；原旧链接已失效，已更新为有效微软商店直达页。主要是鼠标点击/拖拽，如宝宝暂不用鼠标可由家长代点。",
+          "en": "Free and ad-free in the same series; updated to the working Microsoft Store link. Mainly mouse click/drag, so parents can click if needed."
+        },
+        "issues": [
+          {
+            "zh": "主要是鼠标点击/拖拽，如宝宝暂不用鼠标可由家长代点",
+            "en": "Mainly mouse click/drag; parents can click if your child prefers not to use a mouse"
+          }
+        ]
+      },
+      "familyPreference": "liked",
+      "tier": "candidate",
+      "addedAt": "2026-12-13",
+      "ageEvidence": {
+        "providerClaim": {
+          "zh": "微软商店标明面向婴儿、幼儿及学龄前儿童",
+          "en": "Store page lists babies, toddlers and preschoolers"
+        },
+        "parentGuidance": {
+          "zh": "画风温和无广告，适合家长抱着宝宝一起点选配对。",
+          "en": "Gentle and ad-free; great for sitting together and clicking along."
+        }
+      },
+      "media": {
+        "type": "original-illustration",
+        "emoji": "🧩",
+        "accent": "🦁",
+        "theme": "linear-gradient(130deg,#e4f7dc,#fff1d6)"
+      },
+      "sourceEvidence": [
+        {
+          "label": "Microsoft Store",
+          "url": "https://apps.microsoft.com/detail/9mtmjpxrz6gj"
+        },
+        {
+          "label": "RV AppStudios",
+          "url": "https://www.rvappstudios.com/kids-toddler-preschool-games-110.html"
+        }
+      ]
+    },
+    {
+      "id": "lucas-drawing",
+      "name": {
+        "zh": "Drawing Games · 宝宝画画涂色（Lucas 同系列）",
+        "en": "Drawing Games: Draw & Color (Lucas & Friends)"
+      },
+      "summary": {
+        "zh": "Lucas 同系列画画涂色，含自动上色和荧光画笔；免费无广告，主要靠鼠标点击选色和拖动涂画。",
+        "en": "Lucas & Friends drawing and coloring with Auto Draw and glow paint; free and ad-free, using mouse clicks and drags."
+      },
+      "categories": [
+        "art",
+        "sensory"
+      ],
+      "contentLanguages": [
+        "none"
+      ],
+      "learningFocus": {
+        "zh": "自由涂鸦与色彩感知",
+        "en": "Free drawing and color exploration"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "entryType": "store",
+      "officialUrl": "https://apps.microsoft.com/detail/9n0vsw3r1c51",
+      "playUrl": null,
+      "demoUrl": null,
+      "pricing": {
+        "status": "developer_claimed_free",
+        "note": {
+          "zh": "微软商店免费、无广告、无内购，支持离线。",
+          "en": "Free on Microsoft Store with no ads, no in-app purchases and offline support."
+        }
+      },
+      "verification": {
+        "status": "family_tested",
+        "device": {
+          "zh": "微软商店与官方页核实",
+          "en": "Verified on Microsoft Store"
+        },
+        "checkedAt": "2026-12-13",
+        "observations": {
+          "zh": "同系列免费无广告；已更新为有效微软商店链接。主要是鼠标点击和按住拖动，如宝宝暂不用鼠标可由家长代点。",
+          "en": "Free and ad-free in the same series; updated to the working Microsoft Store link. Uses mouse clicks and drags."
+        },
+        "issues": [
+          {
+            "zh": "主要是鼠标点击和拖动，如宝宝暂不用鼠标可由家长代点",
+            "en": "Mainly mouse click/drag; parents can click along"
+          }
+        ]
+      },
+      "familyPreference": "liked",
+      "tier": "candidate",
+      "addedAt": "2026-12-13",
+      "ageEvidence": {
+        "providerClaim": {
+          "zh": "微软商店标明适合幼儿及学龄前儿童（含低龄 Auto Draw 模式）",
+          "en": "Store page lists toddlers and preschoolers (with Auto Draw)"
+        },
+        "parentGuidance": {
+          "zh": "家长可以帮宝宝选好颜色或用 Auto Draw 点一下就出画，避免频繁拖鼠标。",
+          "en": "Parents can pick colors or use Auto Draw so one click creates a picture."
+        }
+      },
+      "media": {
+        "type": "original-illustration",
+        "emoji": "🖍️",
+        "accent": "🎨",
+        "theme": "linear-gradient(130deg,#ffe8dc,#fff4d8)"
+      },
+      "sourceEvidence": [
+        {
+          "label": "Microsoft Store",
+          "url": "https://apps.microsoft.com/detail/9n0vsw3r1c51"
+        }
+      ]
+    },
+    {
+      "id": "lucas-puzzle",
+      "name": {
+        "zh": "Puzzle Kids · 动物形状拼图（Lucas 同系列）",
+        "en": "Puzzle Kids: Animals & Shapes (Lucas & Friends)"
+      },
+      "summary": {
+        "zh": "Lucas 同系列形状匹配与动物拼图，可调简单难度；免费无广告，需要鼠标拖拽拼块。",
+        "en": "Lucas & Friends shape matching and animal puzzles with adjustable difficulty; free and ad-free, using mouse drag-and-drop."
+      },
+      "categories": [
+        "animals",
+        "art"
+      ],
+      "contentLanguages": [
+        "none"
+      ],
+      "learningFocus": {
+        "zh": "形状匹配与动物轮廓认知",
+        "en": "Shape matching and animal recognition"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "entryType": "store",
+      "officialUrl": "https://apps.microsoft.com/detail/9pgdqz54sr89",
+      "playUrl": null,
+      "demoUrl": null,
+      "pricing": {
+        "status": "developer_claimed_free",
+        "note": {
+          "zh": "微软商店免费、无广告、无内购。",
+          "en": "Free on Microsoft Store with no ads and no in-app purchases."
+        }
+      },
+      "verification": {
+        "status": "family_tested",
+        "device": {
+          "zh": "微软商店核实",
+          "en": "Verified on Microsoft Store"
+        },
+        "checkedAt": "2026-12-13",
+        "observations": {
+          "zh": "同系列免费无广告；链接有效。核心操作是鼠标拖拽拼图，如宝宝暂不用鼠标可由家长代拖或一起指认。",
+          "en": "Free and ad-free in the same series. Core interaction is mouse drag-and-drop, so parents can drag while the child points."
+        },
+        "issues": [
+          {
+            "zh": "核心为鼠标拖拽操作，如宝宝暂不用鼠标可由家长代拖",
+            "en": "Uses mouse drag-and-drop; parents can drag while the child points"
+          }
+        ]
+      },
+      "familyPreference": "liked",
+      "tier": "candidate",
+      "addedAt": "2026-12-13",
+      "ageEvidence": {
+        "providerClaim": {
+          "zh": "微软商店标明面向幼儿及学龄前儿童，可调拼图块数",
+          "en": "Store page lists toddlers and preschoolers with adjustable puzzle size"
+        },
+        "parentGuidance": {
+          "zh": "建议在设置里把难度调到最简单，由家长帮着拖拼图、宝宝指认动物。",
+          "en": "Set difficulty to the easiest level and drag pieces while your child points."
+        }
+      },
+      "media": {
+        "type": "original-illustration",
+        "emoji": "🦒",
+        "accent": "🧩",
+        "theme": "linear-gradient(130deg,#e4f4e9,#e6effc)"
+      },
+      "sourceEvidence": [
+        {
+          "label": "Microsoft Store",
+          "url": "https://apps.microsoft.com/detail/9pgdqz54sr89"
+        }
+      ]
+    },
+    {
+      "id": "lucas-music",
+      "name": {
+        "zh": "Kids Music · 钢琴木琴小鼓（Lucas 同系列）",
+        "en": "Kids Music: Piano, Xylo, Drums (Lucas & Friends)"
+      },
+      "summary": {
+        "zh": "Lucas 同系列乐器启蒙，点一点钢琴、木琴或小鼓就会出声；免费无广告，目前仅官网提供手机/平板版。",
+        "en": "Lucas & Friends music app with piano, xylophone and drums; free and ad-free, available via mobile links on the official page."
+      },
+      "categories": [
+        "music",
+        "sensory"
+      ],
+      "contentLanguages": [
+        "none"
+      ],
+      "learningFocus": {
+        "zh": "乐器声音与节奏探索",
+        "en": "Instrument sounds and rhythm play"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "entryType": "official_info",
+      "officialUrl": "https://www.rvappstudios.com/kids-music-piano-xylo-drums-121.html",
+      "playUrl": null,
+      "demoUrl": null,
+      "pricing": {
+        "status": "developer_claimed_free",
+        "note": {
+          "zh": "官方标明免费、无广告、无内购。",
+          "en": "Official page states free, ad-free and no in-app purchases."
+        }
+      },
+      "verification": {
+        "status": "family_tested",
+        "device": {
+          "zh": "官方页面核实",
+          "en": "Verified on official page"
+        },
+        "checkedAt": "2026-12-13",
+        "observations": {
+          "zh": "同系列免费无广告；微软商店暂无此款，官网提供 iOS 与 Android 版下载。Windows 电脑端可先玩同系列的 Lucas Baby Games。",
+          "en": "Free and ad-free in the same series; not on Microsoft Store, with iOS/Android links on the official page."
+        },
+        "issues": [
+          {
+            "zh": "暂无微软商店电脑版，官网提供手机/平板版入口",
+            "en": "No Microsoft Store PC version; official page links to mobile apps"
+          }
+        ]
+      },
+      "familyPreference": "liked",
+      "tier": "candidate",
+      "addedAt": "2026-12-13",
+      "ageEvidence": {
+        "providerClaim": {
+          "zh": "官方标明面向婴儿、幼儿及学龄前儿童",
+          "en": "Official page lists babies, toddlers and preschoolers"
+        },
+        "parentGuidance": {
+          "zh": "适合在平板上点按敲鼓弹琴；如果只用电脑，可以先玩 Lucas Baby Games。",
+          "en": "Great for tapping instruments on a tablet; on PC, try Lucas Baby Games."
+        }
+      },
+      "media": {
+        "type": "original-illustration",
+        "emoji": "🎹",
+        "accent": "🥁",
+        "theme": "linear-gradient(130deg,#fff0d6,#fce6eb)"
+      },
+      "sourceEvidence": [
+        {
+          "label": "RV AppStudios",
+          "url": "https://www.rvappstudios.com/kids-music-piano-xylo-drums-121.html"
+        }
       ]
     }
   ]

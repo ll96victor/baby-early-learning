@@ -52,16 +52,21 @@
         <span data-i18n="ageBadge">0～3 岁家庭适用 · 家长陪同</span>
       </div>
       <h1 data-i18n="headline">为宝宝精选互动早教资源</h1>
-      <p data-i18n="introBody">0～3 岁家庭的早教资源目录。Lucas 优先，中文资源靠前，并如实记录声音、加载与验证状态。</p>
+      <p data-i18n="introBody">给不到两岁宝宝用的电脑早教小站：Lucas 排第一，不看高帧率电视，先收不用鼠标或家长能陪着点的低刺激资源。</p>
     </div>
     <div class="intro-meta">
       <div class="book-stamp">
         <strong id="allCount">0</strong>
-        <span data-i18n="resourceCount">条真实入口 · 三个分层</span>
+        <span data-i18n="resourceCount">条家庭收藏</span>
       </div>
-      <button type="button" class="text-link" data-modal="curation" data-i18n="statusHelp">状态标签怎么看</button>
+      <button type="button" class="text-link" data-modal="curation" data-i18n="statusHelp">怎么选的</button>
     </div>
   </section>
+
+  <details class="parent-note" id="parentNote">
+    <summary data-i18n="parentNoteTitle">为什么建这个小站（家长笔记）</summary>
+    <p data-i18n="parentNoteBody">孩子还不到两岁，不喜欢用鼠标，所以用鼠标的游戏暂时排除。孩子喜欢看卡通/动漫人物，但不能看电视，因为电视动画每秒动画帧数太高，对不到两岁的孩子影响很大。之前玩过 BabySmash（随便敲键盘），玩了一段时间后就不太感兴趣了；也玩过 Lucas（Piano Phone 这类），孩子很喜欢点里面的人物或对应图案看它动，玩得挺不错，但玩久了也想换新鲜的。本来想过用 AI 自己做游戏，后来发现网上已经有不少人做得很好，直接把合适、好玩的收进这个自己的小站里就够用了。</p>
+  </details>
 
   <nav class="bookmark-bar" id="categories" aria-label="资源分类"></nav>
 
@@ -104,7 +109,10 @@
 
   <div class="result-heading">
     <div class="result-copy">
-      <h2><span id="resultTitle" data-i18n="resultTitle">精选互动资源</span> <small id="resultCount"></small></h2>
+      <div class="result-title-row">
+        <h2><span id="resultTitle" data-i18n="resultTitle">精选互动资源</span> <small id="resultCount"></small></h2>
+        <button type="button" class="newest-quick-btn" id="newestQuickBtn" data-i18n="newestQuick">✨ 最新收录优先</button>
+      </div>
       <p class="category-hint" id="categoryHint" hidden></p>
     </div>
     <div class="view-switch" role="group" aria-label="切换展示方式">

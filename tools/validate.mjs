@@ -185,6 +185,7 @@ function checkResource(resource, seenIds, errors) {
   if (!VERIFICATION_STATUSES.includes(verification?.status)) errors.push(`${at('verification.status')} 无效`);
   if (!isBilingual(verification?.device)) errors.push(`${at('verification.device')} 需要中英双语`);
   if (!isIsoDate(verification?.checkedAt)) errors.push(`${at('verification.checkedAt')} 需要 YYYY-MM-DD`);
+  if (!isIsoDate(resource.addedAt)) errors.push(`${at('addedAt')} 需要 YYYY-MM-DD`);
   if (!isBilingual(verification?.observations)) errors.push(`${at('verification.observations')} 需要中英双语`);
   if (!Array.isArray(verification?.issues)) errors.push(`${at('verification.issues')} 必须是数组`);
   for (const issue of verification?.issues || []) {

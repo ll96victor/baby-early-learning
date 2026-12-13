@@ -160,11 +160,16 @@ node tools/sync-readme.mjs --check
 ## 资源清单
 
 <!-- RESOURCE_TABLE_START -->
-共 **19** 条，数据核查日期 **2026-12-13**。
+共 **23** 条，数据核查日期 **2026-12-13**。
 
 | 资源 | 分层 | 入口 | 内容语言 | 平台 | 验证状态 | 家庭偏好 |
 |---|---|---|---|---|---|---|
 | [Lucas Baby Games · 宝宝互动合集](https://apps.microsoft.com/detail/9p1hfcfzmqz0) | 精选 | 查看商店 | 英文 | Windows 应用 | 家长实测 | 家庭喜欢 |
+| [Colors & Shapes · 颜色形状（Lucas 同系列）](https://apps.microsoft.com/detail/9nl6tnmj5sjs) | 待验证 | 查看商店 | 英文 | Windows 应用 | 家长实测 | 家庭喜欢 |
+| [Drawing Games · 宝宝画画涂色（Lucas 同系列）](https://apps.microsoft.com/detail/9n0vsw3r1c51) | 待验证 | 查看商店 | 无语言要求 | Windows 应用 | 家长实测 | 家庭喜欢 |
+| [Kids Music · 钢琴木琴小鼓（Lucas 同系列）](https://www.rvappstudios.com/kids-music-piano-xylo-drums-121.html) | 待验证 | 查看官方页面 | 无语言要求 | Windows 应用 | 家长实测 | 家庭喜欢 |
+| [Kids Toddler & Preschool Games · 幼儿启蒙（Lucas 同系列）](https://apps.microsoft.com/detail/9mtmjpxrz6gj) | 待验证 | 查看商店 | 英文 | Windows 应用 | 家长实测 | 家庭喜欢 |
+| [Puzzle Kids · 动物形状拼图（Lucas 同系列）](https://apps.microsoft.com/detail/9pgdqz54sr89) | 待验证 | 查看商店 | 无语言要求 | Windows 应用 | 家长实测 | 家庭喜欢 |
 | [Digital Dialects 中文动物卡片](https://www.digitaldialects.com/Chinese/Animals.htm) | 待验证 | 开始体验 | 中文 | 网页 | 有异常记录 | 未特别反馈 |
 | [Foxy · 中文启蒙小天地](https://wonghongwei.com/foxys-learning-patch/) | 待验证 | 开始体验 | 中英 | 网页 | 有异常记录 | 未特别反馈 |
 | [Animal Parade · 动物游行](https://toddlerkeyboardgames.com/activity/animal-parade) | 待验证 | 开始体验 | 英文 | 网页 | 自动化测试 | 未特别反馈 |
@@ -173,7 +178,6 @@ node tools/sync-readme.mjs --check
 | [Tiny Hands Play · Peekaboo](https://tinyhandsplay.com/play/peekaboo) | 待验证 | 开始体验 | 英文 | 网页 | 自动化测试 | 未特别反馈 |
 | [TotType · 幼儿键盘游乐场](https://tottype.com/) | 待验证 | 开始体验 | 英文 | 网页 | 自动化测试 | 未特别反馈 |
 | [Alma 恐龙舞蹈](https://pbskids.org/games/play/alma-dino-dance/1679815) | 待验证 | 开始体验 | 英文 | 网页 | 待验证 | 未特别反馈 |
-| [Colors & Shapes 颜色形状](https://apps.microsoft.com/detail/9nl6tnmj5sjs) | 待验证 | 查看商店 | 英文 | Windows 应用 | 待验证 | 未特别反馈 |
 | [KeySplash / TinyFingers · 随便敲键盘](https://github.com/smartexpert/tinyfingers) | 待验证 | 查看项目 | 无语言要求 | 网页 / Windows 应用 | 待验证 | 未特别反馈 |
 | [Kids Keyboard Smash · 随便敲键盘](https://github.com/mazelb/kids-keyboard-smash) | 待验证 | 查看项目 | 无语言要求 | Windows 应用 | 待验证 | 未特别反馈 |
 | [Chrome Music Lab 节奏](https://musiclab.chromeexperiments.com/Rhythm/) | 待验证 | 开始体验 | 无语言要求 | 网页 | 有异常记录 | 未特别反馈 |

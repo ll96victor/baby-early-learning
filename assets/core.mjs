@@ -183,6 +183,16 @@ function compareName(a, b, locale) {
 
 export function sortResources(list, mode = 'featured', locale = 'zh') {
   const copy = [...list];
+  if (mode === 'newest') {
+    copy.sort((a, b) => {
+      const dateDiff = String(b.addedAt || '').localeCompare(String(a.addedAt || ''));
+      if (dateDiff !== 0) return dateDiff;
+      return (featuredWeight(b) - featuredWeight(a))
+        || compareName(a, b, locale)
+        || a.id.localeCompare(b.id);
+    });
+    return copy;
+  }
   if (mode === 'name') {
     copy.sort((a, b) => compareName(a, b, locale) || a.id.localeCompare(b.id));
     return copy;

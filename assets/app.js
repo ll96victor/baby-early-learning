@@ -29,10 +29,16 @@ const UI = {
     platformLabel: '使用平台',
     languageLabel: '资源语言',
     verificationLabel: '验证状态',
-    statusHelp: '状态标签怎么看',
+    statusHelp: '怎么选的',
     headline: '为宝宝精选互动早教资源',
-    introBody: '0～3 岁家庭的早教资源目录。Lucas 优先，中文资源靠前，并如实记录声音、加载与验证状态。',
-    resourceCount: '条真实入口 · 三个分层',
+    introBody: '给不到两岁宝宝用的电脑早教小站：Lucas 排第一，不看高帧率电视，先收不用鼠标或家长能陪着点的低刺激资源。',
+    parentNoteTitle: '为什么建这个小站（家长笔记）',
+    parentNoteBody: '孩子还不到两岁，不喜欢用鼠标，所以用鼠标的游戏暂时排除。孩子喜欢看卡通/动漫人物，但不能看电视，因为电视动画每秒动画帧数太高，对不到两岁的孩子影响很大。之前玩过 BabySmash（随便敲键盘），玩了一段时间后就不太感兴趣了；也玩过 Lucas（Piano Phone 这类），孩子很喜欢点里面的人物或对应图案看它动，玩得挺不错，但玩久了也想换新鲜的。本来想过用 AI 自己做游戏，后来发现网上已经有不少人做得很好，直接把合适、好玩的收进这个自己的小站里就够用了。',
+    newestQuick: '✨ 最新收录优先',
+    newBadge: '新收录',
+    parentTestedBadge: '家长玩过',
+    archiveSummary: '核查档案与来源（给爱折腾的家长看）',
+    resourceCount: '条家庭收藏',
     filterButton: '筛选与排序',
     reset: '清除筛选',
     resultTitle: '精选互动资源',
@@ -376,6 +382,37 @@ const ILLUSTRATIONS = {
     <circle cx="77" cy="52" r="2" fill="#36261B"/>
     <circle cx="83" cy="52" r="2" fill="#36261B"/>
   </svg>`,
+  'lucas-toddler-games': `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#E6F4EA"/>
+    <rect x="22" y="24" width="32" height="32" rx="8" fill="#E06D44" stroke="#36261B" stroke-width="2.4"/>
+    <circle cx="38" cy="40" r="8" fill="#FFFDF8"/>
+    <circle cx="80" cy="40" r="16" fill="#F29B4B" stroke="#36261B" stroke-width="2.4"/>
+    <polygon points="80,31 88,47 72,47" fill="#FFFDF8"/>
+    <rect x="34" y="64" width="52" height="12" rx="6" fill="#4E7E63" stroke="#36261B" stroke-width="2"/>
+  </svg>`,
+  'lucas-drawing': `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#FCEAE2"/>
+    <rect x="24" y="22" width="72" height="52" rx="8" fill="#FFFDF8" stroke="#36261B" stroke-width="2.4"/>
+    <path d="M36 58c8-16 18-16 24 0s16 16 24 0" stroke="#E06D44" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="44" cy="36" r="5" fill="#4E7E63"/>
+    <circle cx="62" cy="34" r="5" fill="#F29B4B"/>
+  </svg>`,
+  'lucas-puzzle': `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#E6EEF8"/>
+    <rect x="24" y="24" width="34" height="48" rx="8" fill="#4F6482" stroke="#36261B" stroke-width="2.4"/>
+    <circle cx="58" cy="48" r="8" fill="#4F6482"/>
+    <rect x="62" y="24" width="34" height="48" rx="8" fill="#F29B4B" stroke="#36261B" stroke-width="2.4"/>
+    <circle cx="62" cy="48" r="7" fill="#E6EEF8"/>
+  </svg>`,
+  'lucas-music': `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#FDF0D3"/>
+    <rect x="20" y="34" width="44" height="36" rx="6" fill="#FFFDF8" stroke="#36261B" stroke-width="2.4"/>
+    <path d="M34 34v36M49 34v36" stroke="#36261B" stroke-width="2"/>
+    <rect x="30" y="34" width="7" height="20" rx="2" fill="#36261B"/>
+    <rect x="45" y="34" width="7" height="20" rx="2" fill="#36261B"/>
+    <ellipse cx="86" cy="54" rx="16" ry="12" fill="#E06D44" stroke="#36261B" stroke-width="2.4"/>
+    <ellipse cx="86" cy="48" rx="16" ry="6" fill="#FFFDF8" stroke="#36261B" stroke-width="2"/>
+  </svg>`,
   tottype: `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
     <rect width="120" height="96" fill="#FAF1E0"/>
     <rect x="20" y="24" width="80" height="48" rx="10" fill="#FFFDF8" stroke="#36261B" stroke-width="2.4"/>
@@ -546,35 +583,36 @@ function updateSelects() {
   els.language.value = state.language;
   els.verification.value = state.verification;
   els.sort.value = state.sort;
+  const newestQuickBtn = document.getElementById('newestQuickBtn');
+  if (newestQuickBtn) {
+    newestQuickBtn.classList.toggle('active', state.sort === 'newest');
+    newestQuickBtn.setAttribute('aria-pressed', String(state.sort === 'newest'));
+  }
 }
 
 function renderCard(resource) {
   const href = entryHref(resource);
   const platforms = resource.platforms.map((id) => platformLabel(data, id, state.locale)).join(' / ');
-  const categoryPills = resource.categories.slice(0, 2)
-    .map((id) => `<span class="pill category">${escapeHtml(pickText(categoryById(data.categories, id).name))}</span>`)
-    .join('');
+  const isHero = resource.tier === 'featured' && state.layout === 'grid';
+  const isNew = resource.addedAt === '2026-12-13';
+  const newBadge = isNew ? `<span class="badge is-new">${escapeHtml(t('newBadge'))}</span>` : '';
   const family = resource.familyPreference === 'liked'
     ? `<span class="family-badge">${ICONS.heartSolid}${escapeHtml(preferenceLabel(data, resource.familyPreference, state.locale))}</span>`
-    : '';
-  const isHero = resource.tier === 'featured' && state.layout === 'grid';
+    : (resource.verification.status === 'family_tested'
+      ? `<span class="badge">${escapeHtml(t('parentTestedBadge'))}</span>`
+      : '');
   const issues = resource.verification.issues || [];
   const issueNote = issues.length
-    ? `<p class="card-note${resource.verification.status === 'issue_reported' ? ' is-warning' : ''}">${escapeHtml(t('boundaryPrefix'))}${escapeHtml(pickText(issues[0]))}${issues.length > 1 ? escapeHtml(formatCount(t('moreIssues'), issues.length - 1)) : ''}</p>`
+    ? `<p class="card-note">${escapeHtml(pickText(issues[0]))}</p>`
     : '';
 
   return `<article class="resource-card${isHero ? ' is-featured-hero' : ''}" data-id="${escapeAttr(resource.id)}">
     ${thumb(resource)}
     <div class="card-main">
-      <div class="card-top">
-        <span class="tier-badge tier-${escapeAttr(resource.tier)}">${escapeHtml(tierLabel(data, resource.tier, state.locale))}</span>
-        ${family}
-        <span class="status ${statusClass(resource.verification.status)}"><span class="status-dot"></span>${escapeHtml(verificationLabel(data, resource.verification.status, state.locale))}</span>
-      </div>
+      ${(newBadge || family) ? `<div class="card-top">${newBadge}${family}</div>` : ''}
       <h3 class="card-title">${escapeHtml(pickText(resource.name))}</h3>
       <p class="card-description">${escapeHtml(pickText(resource.summary))}</p>
       <div class="pills">
-        ${categoryPills}
         <span class="pill lang">${escapeHtml(languageLabel(data, resource.contentLanguages, state.locale))}</span>
         <span class="pill">${escapeHtml(platforms)}</span>
       </div>
@@ -677,70 +715,46 @@ function loadError(error) {
 function openDetails(id) {
   const resource = data.resources.find((item) => item.id === id);
   if (!resource) return;
-  const categories = categoryNames(resource).map((name) => `<span class="pill category">${escapeHtml(name)}</span>`).join('');
-  const issues = resource.verification.issues.length
-    ? `<p class="issue-title">${escapeHtml(t('issuesTitle'))}</p><ul class="issue-list">${resource.verification.issues.map((issue) => `<li>${escapeHtml(pickText(issue))}</li>`).join('')}</ul>`
-    : `<p class="meta-line">${escapeHtml(t('noIssues'))}</p>`;
-  const provider = resource.ageEvidence.providerClaim
-    ? `<p><b>${escapeHtml(t('providerClaim'))}：</b>${escapeHtml(pickText(resource.ageEvidence.providerClaim))}</p>`
-    : '';
-  const learning = resource.learningFocus
-    ? `<section class="detail-section"><h3>${escapeHtml(t('learningFocus'))}</h3><p>${escapeHtml(pickText(resource.learningFocus))}</p></section>`
-    : '';
+  const isNew = resource.addedAt === '2026-12-13';
+  const newBadge = isNew ? `<span class="badge is-new">${escapeHtml(t('newBadge'))}</span>` : '';
   const family = resource.familyPreference === 'liked'
     ? `<span class="family-badge">${ICONS.heartSolid}${escapeHtml(preferenceLabel(data, resource.familyPreference, state.locale))}</span>`
-    : `<span class="tier-badge tier-${escapeAttr(resource.tier)}">${escapeHtml(preferenceLabel(data, resource.familyPreference, state.locale))}</span>`;
+    : '';
+  const issues = resource.verification.issues.length
+    ? `<ul class="issue-list">${resource.verification.issues.map((issue) => `<li>${escapeHtml(pickText(issue))}</li>`).join('')}</ul>`
+    : '';
   const sources = resource.sourceEvidence.map((source) => `<a class="url" href="${escapeAttr(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.label)} ↗</a>`).join(' ');
   els.modalBody.innerHTML = `
     <div class="detail-top">
       ${thumb(resource, 'detail-thumb')}
       <div>
-        <div class="badge-row">
-          <span class="tier-badge tier-${escapeAttr(resource.tier)}">${escapeHtml(tierLabel(data, resource.tier, state.locale))}</span>
-          ${family}
-          <span class="status ${statusClass(resource.verification.status)}"><span class="status-dot"></span>${escapeHtml(verificationLabel(data, resource.verification.status, state.locale))}</span>
-        </div>
+        ${(newBadge || family) ? `<div class="badge-row">${newBadge}${family}</div>` : ''}
         <h2 id="detailHeading">${escapeHtml(pickText(resource.name))}</h2>
         <p class="detail-sub">${escapeHtml(pickText(resource.summary))}</p>
-        <p class="status-desc">${escapeHtml(verificationDescription(data, resource.verification.status, state.locale))}</p>
       </div>
     </div>
     <div class="facts">
       <div class="fact"><b>${escapeHtml(t('platformFact'))}</b>${escapeHtml(resource.platforms.map((item) => platformLabel(data, item, state.locale)).join(' / '))}</div>
       <div class="fact"><b>${escapeHtml(t('languageFact'))}</b>${escapeHtml(languageLabel(data, resource.contentLanguages, state.locale))}</div>
-      <div class="fact"><b>${escapeHtml(t('categoryFact'))}</b><div class="pills">${categories}</div></div>
-      <div class="fact"><b>${escapeHtml(t('pricingFact'))}</b>${escapeHtml(pricingLabel(data, resource.pricing.status, state.locale))}</div>
-      <div class="fact"><b>${escapeHtml(t('entryFact'))}</b>${escapeHtml(entryLabel(data, resource, state.locale))}</div>
-      <div class="fact"><b>${escapeHtml(t('checkedFact'))}</b>${escapeHtml(resource.verification.checkedAt)}</div>
+      <div class="fact"><b>${escapeHtml(t('pricingFact'))}</b>${escapeHtml(pickText(resource.pricing.note))}</div>
     </div>
-    <p class="meta-line">${escapeHtml(pickText(resource.pricing.note))}</p>
     <section class="detail-section">
-      <h3>${escapeHtml(t('howToOpen'))}</h3>
-      <p>${escapeHtml(entryDescription(data, resource, state.locale))}</p>
-      <p class="url">${escapeHtml(entryHref(resource))}</p>
-    </section>
-    <section class="detail-section">
-      <h3>${escapeHtml(t('verificationRecord'))}</h3>
-      <p>${escapeHtml(pickText(resource.verification.observations))}</p>
-      <p class="meta-line">${escapeHtml(pickText(resource.verification.device))} · ${escapeHtml(resource.verification.checkedAt)}</p>
+      <h3>${escapeHtml(t('parentGuidance'))}</h3>
+      <p>${escapeHtml(pickText(resource.ageEvidence.parentGuidance))}</p>
       ${issues}
-    </section>
-    <section class="detail-section">
-      <h3>${escapeHtml(t('ageEvidence'))}</h3>
-      ${provider}
-      <p><b>${escapeHtml(t('parentGuidance'))}：</b>${escapeHtml(pickText(resource.ageEvidence.parentGuidance))}</p>
-      <p class="meta-line">${escapeHtml(pickText(data.meta.ageScope))}</p>
-    </section>
-    ${learning}
-    <section class="detail-section">
-      <h3>${escapeHtml(t('source'))}</h3>
-      <p>${sources}</p>
     </section>
     <div class="detail-cta">
       <a class="primary" href="${escapeAttr(entryHref(resource))}" target="_blank" rel="noopener noreferrer">${escapeHtml(entryLabel(data, resource, state.locale))} ↗</a>
       <button type="button" class="ghost-btn" data-close-inside>${escapeHtml(t('close'))}</button>
     </div>
-    <p class="link-note">${escapeHtml(t('linkNote'))}</p>
+    <details class="archive-details">
+      <summary>${escapeHtml(t('archiveSummary'))}</summary>
+      <div class="archive-body">
+        <p>${escapeHtml(pickText(resource.verification.observations))}</p>
+        <p class="meta-line">${escapeHtml(pickText(resource.verification.device))} · ${escapeHtml(resource.verification.checkedAt)}</p>
+        <p>${sources}</p>
+      </div>
+    </details>
   `;
   els.detailDialog.showModal();
 }
@@ -774,6 +788,16 @@ function openInfoModal(type) {
 }
 
 function bindEvents() {
+  const newestQuickBtn = document.getElementById('newestQuickBtn');
+  if (newestQuickBtn) {
+    newestQuickBtn.addEventListener('click', () => {
+      state.sort = state.sort === 'newest' ? 'featured' : 'newest';
+      els.sort.value = state.sort;
+      newestQuickBtn.classList.toggle('active', state.sort === 'newest');
+      newestQuickBtn.setAttribute('aria-pressed', String(state.sort === 'newest'));
+      render();
+    });
+  }
   els.search.addEventListener('input', (event) => {
     state.search = event.target.value;
     render();
