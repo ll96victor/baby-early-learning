@@ -23,6 +23,7 @@ if hasattr(sys.stdout, "reconfigure"):
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "data" / "resources.json").read_text(encoding="utf-8"))
+TOTAL = len(DATA["resources"])
 
 TRACKER_HOSTS = (
     "google-analytics.com",
@@ -91,9 +92,9 @@ def run_desktop(browser, base_url: str, evidence: Path) -> list[str]:
     )
 
     page.goto(base_url, wait_until="load")
-    wait_cards(page, 14)
+    wait_cards(page, TOTAL)
 
-    check("桌面：加载 14 条资源", page.locator(".resource-card").count() == 14)
+    check("桌面：加载全部资源", page.locator(".resource-card").count() == TOTAL)
     check("桌面：页面标题包含站点名", "宝宝早教资源库" in page.title(), page.title())
     check("桌面：无横向溢出", no_overflow(page))
     check("桌面：无脚本运行错误", not page_errors, "; ".join(page_errors))
@@ -102,7 +103,7 @@ def run_desktop(browser, base_url: str, evidence: Path) -> list[str]:
 
     check("桌面：书签式分类栏可见", page.locator("#categories .cat-btn").count() == 9)
     check("桌面：Lucas 以绘本主故事大卡呈现", page.locator('.resource-card[data-id="lucas"].is-featured-hero').count() == 1)
-    check("桌面：全部 14 张卡片使用内置 SVG 插画", page.locator(".resource-card .thumb svg").count() == 14)
+    check("桌面：全部卡片使用内置 SVG 插画", page.locator(".resource-card .thumb svg").count() == TOTAL)
 
     cards = page.eval_on_selector_all(
         ".resource-card",
@@ -137,8 +138,8 @@ def run_desktop(browser, base_url: str, evidence: Path) -> list[str]:
         if card["href"] != expected_href(resource):
             href_ok = False
             print(f"  href mismatch {resource['id']}: {card['href']} != {expected_href(resource)}")
-    check("桌面：14 条入口按钮语义与数据一致", label_ok)
-    check("桌面：14 条入口链接与数据一致", href_ok)
+    check("桌面：全部入口按钮语义与数据一致", label_ok)
+    check("桌面：全部入口链接与数据一致", href_ok)
 
     source_cards = [resource for resource in DATA["resources"] if resource["entryType"] == "source"]
     check(
@@ -158,28 +159,28 @@ def run_desktop(browser, base_url: str, evidence: Path) -> list[str]:
     check("桌面：随便敲键盘 3 条", keyboard_ids == {"smash", "keyboardsmash", "keysplash"}, str(keyboard_ids))
     check("桌面：分类提示可见", page.locator("#categoryHint").is_visible())
     page.locator("#resetTop").click()
-    wait_cards(page, 14)
+    wait_cards(page, TOTAL)
 
     page.locator("#search").fill("BabySmash")
     wait_cards(page, 1)
     check("桌面：搜索 BabySmash 命中 1 条", page.locator(".resource-card").first.get_attribute("data-id") == "smash")
     page.locator("#clearSearch").click()
-    wait_cards(page, 14)
+    wait_cards(page, TOTAL)
 
     page.select_option("#language", "zh")
     wait_cards(page, 3)
     check("桌面：内容语言中文筛选 3 条", page.locator(".resource-card").count() == 3)
     page.locator("#resetTop").click()
-    wait_cards(page, 14)
+    wait_cards(page, TOTAL)
 
     page.select_option("#verification", "issue_reported")
     wait_cards(page, 5)
     check("桌面：有异常记录筛选 5 条", page.locator(".resource-card").count() == 5)
     page.locator("#resetTop").click()
-    wait_cards(page, 14)
+    wait_cards(page, TOTAL)
 
     page.select_option("#sort", "chinese")
-    wait_cards(page, 14)
+    wait_cards(page, TOTAL)
     check("桌面：中文优先仍保持 Lucas 第一位", page.locator(".resource-card").first.get_attribute("data-id") == "lucas")
     page.select_option("#sort", "featured")
 
@@ -221,19 +222,19 @@ def run_desktop(browser, base_url: str, evidence: Path) -> list[str]:
     page.keyboard.press("Escape")
 
     page.locator("#enSwitch").click()
-    wait_cards(page, 14)
+    wait_cards(page, TOTAL)
     check("英文：界面标题切换", "Gentle discoveries" in text(page, "h1"), text(page, "h1"))
     check("英文：Lucas 按钮为 View store", "View store" in text(page, '[data-id="lucas"] .primary'))
     check("英文：内容语言标签保持独立", "English" in text(page, '[data-id="daniel"] .pills'))
     page.screenshot(path=str(evidence / "desktop-en.png"), full_page=True)
     page.locator("#zhSwitch").click()
-    wait_cards(page, 14)
+    wait_cards(page, TOTAL)
 
     page.locator("#search").fill("zzzz-no-match")
     page.wait_for_selector(".state-box")
     check("空状态：显示无结果", "没有符合条件的资源" in text(page, ".state-box"))
     page.locator("[data-reset-filters]").last.click()
-    wait_cards(page, 14)
+    wait_cards(page, TOTAL)
 
     check("桌面：全程无脚本或控制台错误", not console_errors and not page_errors,
           "; ".join((console_errors + page_errors)[:3]))
@@ -256,9 +257,9 @@ def run_mobile(browser, base_url: str, evidence: Path) -> list[str]:
     page.on("pageerror", lambda error: page_errors.append(str(error)))
 
     page.goto(base_url, wait_until="load")
-    wait_cards(page, 14)
+    wait_cards(page, TOTAL)
 
-    check("手机：加载 14 条资源", page.locator(".resource-card").count() == 14)
+    check("手机：加载全部资源", page.locator(".resource-card").count() == TOTAL)
     check("手机：无横向溢出", no_overflow(page))
     check("手机：无脚本错误", not page_errors, "; ".join(page_errors))
     check("手机：无控制台错误", not console_errors, "; ".join(console_errors))
@@ -284,7 +285,7 @@ def run_mobile(browser, base_url: str, evidence: Path) -> list[str]:
     page.keyboard.press("Escape")
 
     page.locator('.cat-btn[data-cat="all"]').click()
-    wait_cards(page, 14)
+    wait_cards(page, TOTAL)
     page.locator('[data-detail="foxy"]').click()
     page.wait_for_selector("#detailDialog[open]")
     dialog_box = page.locator("#detailDialog").bounding_box()
@@ -299,7 +300,7 @@ def run_mobile(browser, base_url: str, evidence: Path) -> list[str]:
     page.keyboard.press("Escape")
 
     page.locator("#enSwitch").click()
-    wait_cards(page, 14)
+    wait_cards(page, TOTAL)
     check("手机：英文界面切换", "Gentle discoveries" in text(page, "h1"))
     check("手机：英文界面无横向溢出", no_overflow(page))
     check("手机：全程无脚本或控制台错误", not console_errors and not page_errors,

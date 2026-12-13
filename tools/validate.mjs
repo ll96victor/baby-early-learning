@@ -18,7 +18,6 @@ const PLATFORMS = ['web', 'windows'];
 const LANGUAGE_CODES = ['zh', 'en', 'none'];
 const PREFERENCES = ['liked', 'neutral', 'unknown'];
 const CATEGORY_ICONS = ['grid', 'heart', 'speech', 'letters', 'music', 'keyboard', 'paw', 'palette', 'sparkle'];
-const EXPECTED_RESOURCE_COUNT = 14;
 
 function isNonEmptyString(value) {
   return typeof value === 'string' && value.trim().length > 0;
@@ -274,8 +273,8 @@ export function validateData(data) {
     errors.push('resources 必须是数组');
     return errors;
   }
-  if (data.resources.length !== EXPECTED_RESOURCE_COUNT) {
-    errors.push(`资源数量必须为 ${EXPECTED_RESOURCE_COUNT}，当前 ${data.resources.length}`);
+  if (data.resources.length < 1) {
+    errors.push('资源数量不能为空');
   }
   checkCategories(data, errors);
 

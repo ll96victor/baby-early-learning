@@ -88,7 +88,7 @@ const UI = {
     aboutPoints: [
       '采用精装绘本触感卡片排版：顶部书签式分类条，精选条目以主故事大卡呈现，其余条目双列画册或紧凑列表切换。',
       '手机端支持横向分类书签与折叠筛选面板，保持零横向溢出。',
-      '网站与 GitHub README 的 14 条资源清单来自同一份 data/resources.json。',
+      '网站与 GitHub README 的资源清单来自同一份 data/resources.json。',
       '外部链接在新标签页打开，本站不托管、不嵌入第三方游戏。'
     ],
     dataTitle: '数据与版本',
@@ -165,7 +165,7 @@ const UI = {
     aboutPoints: [
       'Uses a picture-book tactile card layout: top bookmark category bar, a hero story card for featured picks, and 2-column album or compact list view.',
       'On mobile, filters collapse cleanly with zero horizontal overflow.',
-      'The website and GitHub README use the same 14-entry data/resources.json.',
+      'The website and GitHub README use the same data/resources.json.',
       'External links open in a new tab; this site does not host or embed third-party games.'
     ],
     dataTitle: 'Data and version',
@@ -330,6 +330,60 @@ const ILLUSTRATIONS = {
     <circle cx="42" cy="48" r="18" fill="#E06D44" stroke="#36261B" stroke-width="2.4"/>
     <rect x="54" y="34" width="28" height="28" rx="6" fill="#4E7E63" stroke="#36261B" stroke-width="2.4"/>
     <polygon points="74,22 96,60 52,60" fill="#F29B4B" stroke="#36261B" stroke-width="2.4" stroke-linejoin="round"/>
+  </svg>`,
+  'tiny-hands-peekaboo': `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#E6F2E9"/>
+    <circle cx="60" cy="48" r="24" fill="#FFFDF8" stroke="#36261B" stroke-width="2.4"/>
+    <circle cx="42" cy="30" r="8" fill="#36261B"/>
+    <circle cx="78" cy="30" r="8" fill="#36261B"/>
+    <ellipse cx="50" cy="46" rx="5" ry="6" fill="#36261B"/>
+    <ellipse cx="70" cy="46" rx="5" ry="6" fill="#36261B"/>
+    <circle cx="50" cy="45" r="2" fill="#FFFDF8"/>
+    <circle cx="70" cy="45" r="2" fill="#FFFDF8"/>
+    <ellipse cx="60" cy="54" rx="4" ry="3" fill="#36261B"/>
+    <path d="M22 76h76" stroke="#4E7E63" stroke-width="4" stroke-linecap="round"/>
+  </svg>`,
+  'bongo-cat': `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#FDF0D3"/>
+    <path d="M36 52c0-14 10-24 24-24s24 10 24 24v6H36v-6Z" fill="#FFFDF8" stroke="#36261B" stroke-width="2.4"/>
+    <polygon points="38,34 44,20 52,30" fill="#FFFDF8" stroke="#36261B" stroke-width="2.4" stroke-linejoin="round"/>
+    <polygon points="82,34 76,20 68,30" fill="#FFFDF8" stroke="#36261B" stroke-width="2.4" stroke-linejoin="round"/>
+    <circle cx="52" cy="43" r="2.6" fill="#36261B"/>
+    <circle cx="68" cy="43" r="2.6" fill="#36261B"/>
+    <rect x="28" y="58" width="26" height="20" rx="5" fill="#E06D44" stroke="#36261B" stroke-width="2.4"/>
+    <rect x="66" y="58" width="26" height="20" rx="5" fill="#4E7E63" stroke="#36261B" stroke-width="2.4"/>
+  </svg>`,
+  'owlie-boo': `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#E9EEF6"/>
+    <rect x="38" y="24" width="44" height="50" rx="22" fill="#8C6D56" stroke="#36261B" stroke-width="2.4"/>
+    <circle cx="51" cy="43" r="8" fill="#FFFDF8" stroke="#36261B" stroke-width="2"/>
+    <circle cx="69" cy="43" r="8" fill="#FFFDF8" stroke="#36261B" stroke-width="2"/>
+    <circle cx="51" cy="43" r="3" fill="#36261B"/>
+    <circle cx="69" cy="43" r="3" fill="#36261B"/>
+    <polygon points="60,48 56,55 64,55" fill="#F29B4B" stroke="#36261B" stroke-width="2" stroke-linejoin="round"/>
+    <ellipse cx="60" cy="64" rx="11" ry="8" fill="#FAF1E0"/>
+  </svg>`,
+  'animal-parade': `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#E4F2F8"/>
+    <rect y="64" width="120" height="32" fill="#DCECD9"/>
+    <circle cx="42" cy="52" r="15" fill="#F29B4B" stroke="#36261B" stroke-width="2.4"/>
+    <circle cx="29" cy="48" r="5" fill="#F29B4B" stroke="#36261B" stroke-width="2"/>
+    <circle cx="55" cy="48" r="5" fill="#F29B4B" stroke="#36261B" stroke-width="2"/>
+    <circle cx="38" cy="50" r="2.2" fill="#36261B"/>
+    <circle cx="46" cy="50" r="2.2" fill="#36261B"/>
+    <circle cx="80" cy="54" r="13" fill="#4F6482" stroke="#36261B" stroke-width="2.4"/>
+    <ellipse cx="80" cy="57" rx="7" ry="8" fill="#FFFDF8"/>
+    <circle cx="77" cy="52" r="2" fill="#36261B"/>
+    <circle cx="83" cy="52" r="2" fill="#36261B"/>
+  </svg>`,
+  tottype: `<svg viewBox="0 0 120 96" fill="none" aria-hidden="true">
+    <rect width="120" height="96" fill="#FAF1E0"/>
+    <rect x="20" y="24" width="80" height="48" rx="10" fill="#FFFDF8" stroke="#36261B" stroke-width="2.4"/>
+    <rect x="30" y="34" width="24" height="24" rx="6" fill="#E06D44" stroke="#36261B" stroke-width="2"/>
+    <path d="M42 40v12M36 46h12" stroke="#FFFDF8" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="76" cy="46" r="13" fill="#F29B4B" stroke="#36261B" stroke-width="2"/>
+    <polygon points="66,37 69,28 75,35" fill="#F29B4B" stroke="#36261B" stroke-width="2" stroke-linejoin="round"/>
+    <polygon points="86,37 83,28 77,35" fill="#F29B4B" stroke="#36261B" stroke-width="2" stroke-linejoin="round"/>
   </svg>`
 };
 
@@ -417,9 +471,10 @@ function hydrateStaticText() {
   document.title = `${pickText(data.meta.siteName)} · ${pickText(data.meta.tagline)}`;
   const description = document.querySelector('meta[name="description"]');
   if (description) {
+    const count = data?.resources?.length ?? 19;
     description.content = state.locale === 'zh'
-      ? '面向 0～3 岁家庭的早教互动资源导航：14 条真实入口、双语说明、验证状态与家庭反馈。'
-      : 'An early-learning resource directory for families with children aged 0–3: 14 real entries, bilingual notes, verification states and family feedback.';
+      ? `面向 0～3 岁家庭的早教互动资源导航：${count} 条真实入口、双语说明、验证状态与家庭反馈。`
+      : `An early-learning resource directory for families with children aged 0–3: ${count} real entries, bilingual notes, verification states and family feedback.`;
   }
   document.querySelectorAll('[data-i18n]').forEach((element) => {
     element.textContent = t(element.dataset.i18n);

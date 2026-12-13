@@ -21,11 +21,14 @@ test('分类筛选：家庭喜欢只有 Lucas', () => {
   assert.deepEqual(ids(filterResources(data, { ...DEFAULT_STATE, category: 'liked' })), ['lucas']);
 });
 
-test('分类筛选：随便敲键盘 3 条且包含 BabySmash', () => {
+test('分类筛选：随便敲键盘包含 BabySmash 与新增键盘资源', () => {
+  const expectedCount = data.resources.filter((r) => r.categories.includes('keyboard')).length;
   const result = ids(filterResources(data, { ...DEFAULT_STATE, category: 'keyboard' }));
-  assert.equal(result.length, 3);
+  assert.equal(result.length, expectedCount);
   assert.ok(result.includes('smash'));
-  assert.equal(categoryCount(data.resources, 'keyboard'), 3);
+  assert.ok(result.includes('tiny-hands-peekaboo'));
+  assert.ok(result.includes('tottype'));
+  assert.equal(categoryCount(data.resources, 'keyboard'), expectedCount);
 });
 
 test('分类筛选：中文启蒙包含 Digital、Foxy、Momo', () => {
@@ -50,27 +53,30 @@ test('平台筛选：Windows 条目包含商店与源码项目', () => {
   assert.ok(!result.includes('daniel'));
 });
 
-test('验证状态筛选：有异常记录 5 条', () => {
+test('验证状态筛选：有异常记录数量与数据源一致', () => {
+  const expected = data.resources.filter((r) => r.verification.status === 'issue_reported').map((r) => r.id);
   const result = ids(filterResources(data, { ...DEFAULT_STATE, verification: 'issue_reported' }));
-  assert.deepEqual(new Set(result), new Set(['foxy', 'digital', 'daniel', 'rhythm', 'momo']));
+  assert.deepEqual(new Set(result), new Set(expected));
 });
 
 test('搜索支持英文名称、中文分类与大小写', () => {
   assert.deepEqual(ids(filterResources(data, { ...DEFAULT_STATE, search: 'BabySmash' })), ['smash']);
   assert.deepEqual(ids(filterResources(data, { ...DEFAULT_STATE, search: 'LUCAS' })), ['lucas']);
   const keyboard = ids(filterResources(data, { ...DEFAULT_STATE, search: '随便敲键盘' }));
-  assert.deepEqual(new Set(keyboard), new Set(['smash', 'keyboardsmash', 'keysplash']));
+  for (const id of ['smash', 'keyboardsmash', 'keysplash']) {
+    assert.ok(keyboard.includes(id));
+  }
 });
 
 test('搜索空白不会误伤结果', () => {
-  assert.equal(filterResources(data, { ...DEFAULT_STATE, search: '   ' }).length, 14);
+  assert.equal(filterResources(data, { ...DEFAULT_STATE, search: '   ' }).length, data.resources.length);
   assert.equal(normalizeText('  Lucas   Baby  '), 'lucas baby');
 });
 
 test('排序：精选、中文优先、名称排序结果稳定', () => {
   const featured = ids(sortResources(data.resources, 'featured', 'zh'));
   assert.equal(featured[0], 'lucas');
-  assert.equal(featured.length, 14);
+  assert.equal(featured.length, data.resources.length);
 
   const chinese = ids(sortResources(data.resources, 'chinese', 'zh'));
   assert.equal(chinese[0], 'lucas');
@@ -114,5 +120,11 @@ test('筛选标签与计数', () => {
   assert.deepEqual(labels, ['随便敲键盘', 'Windows 应用', '无语言要求', '待验证']);
   assert.equal(formatCount('共 {n} 条', 3), '共 3 条');
   const counts = dataCounts(data);
-  assert.deepEqual(counts, { total: 14, featured: 1, candidate: 10, watch: 3 });
+  const expectedCounts = {
+    total: data.resources.length,
+    featured: data.resources.filter((r) => r.tier === 'featured').length,
+    candidate: data.resources.filter((r) => r.tier === 'candidate').length,
+    watch: data.resources.filter((r) => r.tier === 'watch').length
+  };
+  assert.deepEqual(counts, expectedCounts);
 });

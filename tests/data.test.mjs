@@ -17,9 +17,9 @@ test('数据契约校验无错误', () => {
   assert.deepEqual(validateData(data), []);
 });
 
-test('保留 14 条资源且 id 唯一', () => {
-  assert.equal(data.resources.length, 14);
-  assert.equal(new Set(data.resources.map((resource) => resource.id)).size, 14);
+test('保留全部资源且 id 唯一', () => {
+  assert.ok(data.resources.length >= 1);
+  assert.equal(new Set(data.resources.map((resource) => resource.id)).size, data.resources.length);
 });
 
 test('Lucas 是第一条精选，并跳转官方商店', () => {
@@ -84,7 +84,7 @@ test('英文界面入口标签同样区分四类入口', () => {
   }
 });
 
-test('默认筛选返回全部 14 条', () => {
+test('默认筛选返回全部资源', () => {
   const list = selectResources(data, { ...DEFAULT_STATE }, 'zh');
-  assert.equal(list.length, 14);
+  assert.equal(list.length, data.resources.length);
 });

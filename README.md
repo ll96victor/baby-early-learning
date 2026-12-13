@@ -1,13 +1,13 @@
 # 宝宝早教资源库
 
-面向 0～3 岁家庭的早教互动资源导航。收录 14 条真实入口，用中文和 English 说明玩法、语言、平台、价格核查程度、验证状态与家庭反馈，帮助家长先判断“怎么打开、有没有声音、有没有中文”，再决定要不要试。
+面向 0～3 岁家庭的早教互动资源导航。收录多条真实入口，用中文和 English 说明玩法、语言、平台、价格核查程度、验证状态与家庭反馈，帮助家长先判断“怎么打开、有没有声音、有没有中文”，再决定要不要试。
 
 - 在线网站：https://ll96victor.github.io/baby-early-learning/
 - GitHub 仓库：https://github.com/ll96victor/baby-early-learning
 
 ## 功能特性
 
-- 14 条资源，按“精选 / 待验证 / 观察”三个展示分层排序；Lucas Baby Games 固定第一位，并标明这是本家庭的正面体验。
+- 全部资源按“精选 / 待验证 / 观察”三个展示分层排序；Lucas Baby Games 固定第一位，并标明这是本家庭的正面体验。
 - 采用「B1 · 精装绘本触感卡片风」全宽呼吸排布：顶部书签式分类条，精选条目以主故事大卡呈现，其余条目支持双列画册与紧凑列表切换；手机端分类可横向滑动，筛选收进折叠面板。
 - 支持搜索、按兴趣分类、按平台、内容语言和验证状态筛选，支持精选优先、中文优先、名称排序，以及列表 / 宫格切换。
 - 中文 / English 界面切换；界面语言与资源实际语言分开标注。
@@ -42,7 +42,7 @@ http://localhost:8000/
 
 1. 打开首页，等待资源列表加载。
 2. 确认第一条是 Lucas Baby Games，按钮显示“查看商店”。
-3. 成功标志：页面显示 14 条资源，侧边栏有 9 个分类，搜索“随便敲键盘”能看到 3 条键盘类资源。
+3. 成功标志：页面显示全部资源（与 `data/resources.json` 一致），侧边栏有 9 个分类，搜索“随便敲键盘”能看到键盘类资源。
 
 ## 使用说明
 
@@ -85,7 +85,7 @@ http://localhost:8000/
 
 ### 技术细节
 
-- `data/resources.json` 是唯一资源事实源，包含 14 条资源、分类、入口类型、验证等级、家庭偏好、价格状态和来源。
+- `data/resources.json` 是唯一资源事实源，包含全部资源、分类、入口类型、验证等级、家庭偏好、价格状态和来源。
 - `assets/core.mjs` 是不依赖 DOM 的纯逻辑，浏览器、Node 测试和 README 生成脚本共用。
 - `tools/validate.mjs` 校验数据契约；`tools/sync-readme.mjs` 生成 README 的资源清单并检查同步。
 - 站点部署在 GitHub Pages，默认分支 `main`，发布目录为仓库根目录。
@@ -108,7 +108,7 @@ baby-early-learning/
 │   ├── app.js                 # 读取数据、渲染、筛选与弹窗
 │   └── core.mjs               # 浏览器与 Node 共用的纯逻辑
 ├── data/
-│   └── resources.json         # 14 条资源与分类的唯一事实源
+│   └── resources.json         # 资源与分类的唯一事实源
 ├── tools/
 │   ├── validate.mjs           # 数据契约校验
 │   ├── sync-readme.mjs        # 生成 / 检查 README 资源清单
@@ -160,15 +160,18 @@ node tools/sync-readme.mjs --check
 ## 资源清单
 
 <!-- RESOURCE_TABLE_START -->
-共 **14** 条，数据核查日期 **2026-10-26**。
+共 **19** 条，数据核查日期 **2026-12-13**。
 
 | 资源 | 分层 | 入口 | 内容语言 | 平台 | 验证状态 | 家庭偏好 |
 |---|---|---|---|---|---|---|
 | [Lucas Baby Games · 宝宝互动合集](https://apps.microsoft.com/detail/9p1hfcfzmqz0) | 精选 | 查看商店 | 英文 | Windows 应用 | 家长实测 | 家庭喜欢 |
 | [Digital Dialects 中文动物卡片](https://www.digitaldialects.com/Chinese/Animals.htm) | 待验证 | 开始体验 | 中文 | 网页 | 有异常记录 | 未特别反馈 |
 | [Foxy · 中文启蒙小天地](https://wonghongwei.com/foxys-learning-patch/) | 待验证 | 开始体验 | 中英 | 网页 | 有异常记录 | 未特别反馈 |
+| [Animal Parade · 动物游行](https://toddlerkeyboardgames.com/activity/animal-parade) | 待验证 | 开始体验 | 英文 | 网页 | 自动化测试 | 未特别反馈 |
 | [Pinkalicious 舞蹈互动](https://pbskids.org/games/play/pinkalicious-dance-game/78525) | 待验证 | 开始体验 | 英文 | 网页 | 自动化测试 | 未特别反馈 |
 | [Pinkamusical 音乐花园](https://pbskids.org/games/play/pinkamusical-garden/128160) | 待验证 | 开始体验 | 英文 | 网页 | 自动化测试 | 未特别反馈 |
+| [Tiny Hands Play · Peekaboo](https://tinyhandsplay.com/play/peekaboo) | 待验证 | 开始体验 | 英文 | 网页 | 自动化测试 | 未特别反馈 |
+| [TotType · 幼儿键盘游乐场](https://tottype.com/) | 待验证 | 开始体验 | 英文 | 网页 | 自动化测试 | 未特别反馈 |
 | [Alma 恐龙舞蹈](https://pbskids.org/games/play/alma-dino-dance/1679815) | 待验证 | 开始体验 | 英文 | 网页 | 待验证 | 未特别反馈 |
 | [Colors & Shapes 颜色形状](https://apps.microsoft.com/detail/9nl6tnmj5sjs) | 待验证 | 查看商店 | 英文 | Windows 应用 | 待验证 | 未特别反馈 |
 | [KeySplash / TinyFingers · 随便敲键盘](https://github.com/smartexpert/tinyfingers) | 待验证 | 查看项目 | 无语言要求 | 网页 / Windows 应用 | 待验证 | 未特别反馈 |
@@ -176,7 +179,9 @@ node tools/sync-readme.mjs --check
 | [Chrome Music Lab 节奏](https://musiclab.chromeexperiments.com/Rhythm/) | 待验证 | 开始体验 | 无语言要求 | 网页 | 有异常记录 | 未特别反馈 |
 | [Daniel Tiger 跳舞派对](https://pbskids.org/games/play/dance-party/86157) | 待验证 | 开始体验 | 英文 | 网页 | 有异常记录 | 未特别反馈 |
 | [Momo 中文童谣](https://www.momochinese.com/) | 观察 | 开始体验 | 中文 | 网页 | 有异常记录 | 未特别反馈 |
+| [Bongo Cat · 敲鼓小猫](https://bongo.cat/) | 观察 | 开始体验 | 英文 | 网页 | 自动化测试 | 未特别反馈 |
 | [Tiny Dino 恐龙儿歌](https://kids-storybook.com/games/tiny-dino) | 观察 | 开始体验 | 英文 | 网页 | 自动化测试 | 未特别反馈 |
+| [Owlie Boo · 按键动物](https://owlieboo.com/) | 观察 | 查看官方页面 | 英文 | 网页 | 有异常记录 | 未特别反馈 |
 | [BabySmash · 随便敲键盘](https://www.babysmash.com/) | 观察 | 查看官方页面 | 无语言要求 | Windows 应用 | 家长实测 | 兴趣一般 |
 <!-- RESOURCE_TABLE_END -->
 
@@ -201,6 +206,6 @@ node --test                      # 排序、筛选、数据与 README 同步
 python tools/e2e_check.py --base-url http://127.0.0.1:8000
 ```
 
-真实浏览器验收覆盖桌面与手机视口、14 条资源、Lucas 首位、入口按钮语义、分类、搜索、筛选、双语、列表 / 宫格、详情弹窗、横向溢出和控制台错误。
+真实浏览器验收覆盖桌面与手机视口、全部资源、Lucas 首位、入口按钮语义、分类、搜索、筛选、双语、列表 / 宫格、详情弹窗、横向溢出和控制台错误。
 
 详细变更记录、发布方式与回滚说明见《宝宝早教资源库-维护与交接文档.md》。
