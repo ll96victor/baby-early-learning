@@ -13,10 +13,7 @@ import {
   featuredOrder,
   languageLabel,
   pick,
-  platformLabel,
-  preferenceLabel,
-  tierLabel,
-  verificationLabel
+  platformLabel
 } from '../assets/core.mjs';
 import { loadData } from './validate.mjs';
 
@@ -29,25 +26,40 @@ function escapeCell(value) {
   return String(value).replace(/\|/g, '\\|').replace(/\n/g, ' ');
 }
 
+function findGithubUrl(resource) {
+  const candidates = [
+    resource.officialUrl,
+    resource.playUrl,
+    resource.demoUrl,
+    ...(resource.sourceEvidence || []).map((item) => item.url)
+  ].filter(Boolean);
+  return candidates.find((url) => /^https:\/\/github\.com\//i.test(url)) || null;
+}
+
 export function renderTable(data) {
   const rows = featuredOrder(data, 'zh').map((resource) => {
     const name = pick(resource.name, 'zh');
+    const href = entryHref(resource);
+    const webLink = (resource.entryType === 'source' && /^https:\/\/github\.com\//i.test(href))
+      ? (resource.demoUrl ? `[在线试玩](${resource.demoUrl})` : '—')
+      : `[${escapeCell(entryLabel(data, resource, 'zh'))}](${href})`;
+    const githubUrl = findGithubUrl(resource);
+    const githubCell = githubUrl ? `[GitHub 仓库](${githubUrl})` : '—';
     return [
-      `[${escapeCell(name)}](${entryHref(resource)})`,
-      tierLabel(data, resource.tier, 'zh'),
-      entryLabel(data, resource, 'zh'),
+      escapeCell(name),
+      webLink,
+      githubCell,
       languageLabel(data, resource.contentLanguages, 'zh'),
       resource.platforms.map((id) => platformLabel(data, id, 'zh')).join(' / '),
-      verificationLabel(data, resource.verification.status, 'zh'),
-      preferenceLabel(data, resource.familyPreference, 'zh')
+      escapeCell(pick(resource.summary, 'zh'))
     ].map(escapeCell);
   });
 
   return [
-    `共 **${data.resources.length}** 条，数据核查日期 **${data.meta.auditedAt}**。`,
+    `共 **${data.resources.length}** 条收藏，最近更新 **${data.meta.auditedAt}**。`,
     '',
-    '| 资源 | 分层 | 入口 | 内容语言 | 平台 | 验证状态 | 家庭偏好 |',
-    '|---|---|---|---|---|---|---|',
+    '| 资源名称 | 在线网站 / 商店入口 | 开源 GitHub 仓库 | 语言 | 平台 | 简介 |',
+    '|---|---|---|---|---|---|',
     ...rows.map((row) => `| ${row.join(' | ')} |`)
   ].join('\n');
 }

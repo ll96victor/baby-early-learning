@@ -28,7 +28,7 @@ test('README 包含线上地址与仓库地址', () => {
 
 test('README 清单行数与数据源一致且 Lucas 第一', () => {
   const data = JSON.parse(readFileSync(join(ROOT, 'data', 'resources.json'), 'utf8'));
-  const rows = block().split('\n').filter((line) => line.startsWith('| ['));
+  const rows = block().split('\n').filter((line) => line.startsWith('| ') && !line.startsWith('| 资源名称') && !line.startsWith('|---'));
   assert.equal(rows.length, data.resources.length);
   assert.ok(rows[0].includes('Lucas Baby Games'));
 });

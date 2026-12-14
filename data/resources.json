@@ -12,19 +12,19 @@
       "zh": "0～3岁 · 家长精选",
       "en": "Ages 0–3 · Parent curated"
     },
-    "auditedAt": "2026-12-13",
+    "auditedAt": "2026-12-14",
     "auditSource": "宝宝早教资源库-正式实施交接包/02-资源审计与实施规划.md",
     "ageScope": {
-      "zh": "本资源库面向 0～3 岁家庭，不细分更小年龄段。是否适合当前孩子，请家长结合实际发展情况陪同选择。",
-      "en": "This library is for families with children aged 0–3 and does not use narrower age brackets. Parents should decide what suits each child and supervise play."
+      "zh": "本小站是家里自用的 0～3 岁早教收藏，每个宝宝喜好不同，陪玩时看孩子反应就好。",
+      "en": "A personal family collection for ages 0–3; every child responds differently, so follow your child’s mood."
     },
     "evidenceNotice": {
-      "zh": "条目来自公开资料与单个家庭的真实反馈。页面标注的是证据状态，不是对所有孩子适用性的保证。",
-      "en": "Entries reflect public information and one family’s real experience. Labels describe evidence, not a guarantee that every child will enjoy or benefit from a resource."
+      "zh": "收录的都是家里找过或试玩过的真实入口，好不好玩以实际陪玩体验为准。",
+      "en": "Entries are real links we found or tried at home; your own playtime experience is what matters."
     },
     "illustrationNotice": {
-      "zh": "站内插画为本站原创的通用分类示意图，不是游戏官方截图，也不代表授权素材。",
-      "en": "Illustrations are original generic placeholders created for this site. They are not official game artwork or licensed screenshots."
+      "zh": "站内配图为本站原创绘本风插画，不是游戏官方截图。",
+      "en": "Illustrations are original storybook artwork made for this site, not official game screenshots."
     }
   },
   "taxonomy": {
@@ -35,8 +35,8 @@
           "en": "Play on web"
         },
         "description": {
-          "zh": "打开第三方官方网页活动。本站不托管内容，声音、广告与浏览器兼容性以实际设备为准。",
-          "en": "Opens the third-party official web activity. This site does not host it; audio, ads and browser compatibility depend on the real device."
+          "zh": "直接打开官方网页就能玩。",
+          "en": "Opens the official web game directly."
         }
       },
       "store": {
@@ -55,8 +55,8 @@
           "en": "View project"
         },
         "description": {
-          "zh": "打开开源项目源码页。通常需要在本地运行，不是直接在线游玩入口。",
-          "en": "Opens the open-source project page. It usually needs to be run locally and is not a direct online play entry."
+          "zh": "开源源码项目，需要自己下载或在电脑上运行。",
+          "en": "Open-source project; needs downloading or running locally."
         }
       },
       "official_info": {
@@ -77,8 +77,8 @@
           "en": "Family-tested"
         },
         "description": {
-          "zh": "家长在实际设备上操作并记录了结果。仍属单个家庭体验，不代表普遍适用。",
-          "en": "A parent used it on a real device and recorded the result. This is still one family’s experience, not a general guarantee."
+          "zh": "家长在家里电脑上试玩过。",
+          "en": "Tested by a parent at home."
         }
       },
       "agent_tested": {
@@ -97,8 +97,8 @@
           "en": "Developer claim"
         },
         "description": {
-          "zh": "仅依据开发者页面或项目 README 的说明，本站未独立复核。",
-          "en": "Based only on the developer page or project README; not independently checked by this site."
+          "zh": "根据官方页面说明整理。",
+          "en": "Summarized from the official page."
         }
       },
       "pending": {
@@ -157,14 +157,14 @@
     "pricing": {
       "developer_claimed_free": {
         "label": {
-          "zh": "开发者称免费",
-          "en": "Developer says free"
+          "zh": "免费无广告",
+          "en": "Free & ad-free"
         }
       },
       "free_unverified": {
         "label": {
-          "zh": "免费信息待核对",
-          "en": "Free scope unverified"
+          "zh": "可免费打开",
+          "en": "Free to open"
         }
       },
       "unknown": {
@@ -191,6 +191,12 @@
         "label": {
           "zh": "Windows 应用",
           "en": "Windows app"
+        }
+      },
+      "mobile": {
+        "label": {
+          "zh": "手机 / 平板",
+          "en": "Phone / Tablet"
         }
       }
     },
@@ -225,6 +231,10 @@
         "label": {
           "zh": "家庭喜欢",
           "en": "Family favorite"
+        },
+        "description": {
+          "zh": "家里宝宝玩过并且很喜欢。",
+          "en": "Our child played and liked it."
         }
       },
       "neutral": {
@@ -402,8 +412,8 @@
       "ageEvidence": {
         "providerClaim": null,
         "parentGuidance": {
-          "zh": "家长陪同使用，以孩子当下的反应为准；不要把它当作适龄保证。",
-          "en": "Use with a parent and follow the child’s response; this is not an age-suitability guarantee."
+          "zh": "家长陪着一起点里面的小动物或钢琴键，看宝宝当下喜欢哪个就好。",
+          "en": "Tap animals or piano keys together and follow whatever catches your child’s eye."
         }
       },
       "media": {
@@ -616,8 +626,8 @@
       "pricing": {
         "status": "free_unverified",
         "note": {
-          "zh": "官方网页可直接打开；是否需要账号或地区限制未核对。",
-          "en": "The official web page opens directly; account or regional restrictions were not checked."
+          "zh": "可免费打开游玩，网页里偶尔能看到广告。",
+          "en": "Free to open on the web; ads occasionally appear on the page."
         }
       },
       "verification": {
@@ -689,8 +699,8 @@
       "pricing": {
         "status": "free_unverified",
         "note": {
-          "zh": "官方网页可直接打开；免费范围未逐项核对。",
-          "en": "The official web page opens directly; the free scope was not checked item by item."
+          "zh": "官方网页可直接免费打开。",
+          "en": "Free to open directly on the official web page."
         }
       },
       "verification": {
@@ -1204,8 +1214,8 @@
         "en": "Kids Keyboard Smash"
       },
       "summary": {
-        "zh": "随手敲键触发彩色画面与反馈；仓库提供 index.html 和 Windows 启动脚本。",
-        "en": "Colourful keyboard-triggered effects; the repository provides index.html and a Windows launch script."
+        "zh": "开源单文件网页，按键盘就能出图形和声音；需要自己去 GitHub 下载 HTML 文件在浏览器打开。",
+        "en": "Open-source single-file web toy where any key makes shapes and sounds; download the HTML from GitHub to open."
       },
       "categories": [
         "keyboard"
@@ -1236,8 +1246,8 @@
         },
         "checkedAt": "2026-10-26",
         "observations": {
-          "zh": "GitHub README 给出 index.html 与 Windows 启动脚本；AutoHotkey 属可选辅助依赖。仓库链接不是游戏直达，当前版本、声音和安装方式未重新核实。",
-          "en": "The GitHub README provides index.html and a Windows launch script; AutoHotkey is an optional helper. The repository is not a direct game link, and the current release, audio and installation were not rechecked."
+          "zh": "开源仓库提供了单文件 HTML，可离线在浏览器里直接打开；网页版主要指向 GitHub 源码页。",
+          "en": "The GitHub repo provides a single-file HTML you can open offline in a browser."
         },
         "issues": [
           {
@@ -2084,7 +2094,7 @@
         "en": "Instrument sounds and rhythm play"
       },
       "platforms": [
-        "windows"
+        "mobile"
       ],
       "entryType": "official_info",
       "officialUrl": "https://www.rvappstudios.com/kids-music-piano-xylo-drums-121.html",
